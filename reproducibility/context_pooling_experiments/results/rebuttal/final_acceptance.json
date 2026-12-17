@@ -1,0 +1,25 @@
+{
+  "verified_utc": "2026-11-01T01:31:42.894304+00:00",
+  "status": "all_scientific_and_reporting_checks_passed",
+  "phase_completion_counts": {
+    "phase_A_core": 160,
+    "phase_B_calibration": 125,
+    "phase_C_exact": 340,
+    "phase_D_approximate": 240
+  },
+  "unique_learning_completions": 865,
+  "duplicate_completion_log_entries": 0,
+  "all_original_scientific_files_byte_identical": true,
+  "original_files_compared_to_supplied_zip": 56,
+  "source_sha256": "aa35b261e4fc3225278f6d21a760a7dae2d84b93959de78cb2295db2bf7e43d0",
+  "strict_analysis_complete": true,
+  "evaluation_used_for_selection": false,
+  "timing_runs": 10,
+  "timing_snapshots": 30,
+  "timing_equivalence": "passed",
+  "main_driver_exit_code": 0,
+  "reviewer_response_characters": 1456,
+  "report_word_count": 2143,
+  "visual_qa": "Core sensitivity, full learning curve, Tier-L comparison, diagnostic comparison, and timing summary inspected; timing label and legend placement corrected.",
+  "archive_validation": "Performed separately by scripts/package_results.py; see outer ZIP SHA-256 and inner artifact_checksums.json."
+}

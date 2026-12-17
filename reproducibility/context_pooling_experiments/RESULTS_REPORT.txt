@@ -1,0 +1,279 @@
+CONTEXT-POOLED REPLAY — ADDITIONAL EXPERIMENTS: RESULTS REPORT
+Completed 31 October 2026, America/New_York (1 November UTC).
+Compact sharing edition. See README.txt for included evidence and omissions.
+
+All 865 planned learning jobs and all ten serial timing runs completed. The
+strict full analysis has no missing or invalid jobs; all 30 timing snapshots
+pass planner equivalence. The frozen executable source remains
+aa35b261e4fc3225278f6d21a760a7dae2d84b93959de78cb2295db2bf7e43d0.
+The results support reuse gains and strong coefficient sensitivity. Tighter
+certified tolerances improve approximate-context learning, but coarse pooling
+still loses. Lazy planning beats ambient-fresh planning and loses to the
+component-fresh implementation. Near-optimal reward does not imply low failure.
+
+1. Scope and statistical interpretation
+
+The supplied synthetic environment is unchanged: K=10,000, H=20, C=20, D=3.
+The campaign contains 160 core evaluations, 125 calibration runs, 340 additional
+exact evaluations, and 240 approximate evaluations. Phase C reused the core
+results. No historical scientific results were imported. Setup/design gates
+and all 172 supplied correctness tests passed. The campaign driver exited 0.
+
+Calibration used seeds 101–105; evaluation used seeds 201–220. The prospective
+objective was mean cumulative pseudo-regret at K=10,000 for each arm, with the
+largest coefficient breaking exact ties. Final selections exactly match the
+calibration-only snapshot; evaluation was not used for selection. This differs
+from the historical rule (largest nonzero coefficient within 5% of best pooled
+late regret, applied to two methods).
+
+Learning intervals are pointwise 95% percentile bootstrap intervals over 20
+whole evaluation seeds, with 5,000 draws. Contrasts resample matched seed
+differences. Selected-coefficient intervals are conditional on the calibration
+choice; they do not include selection uncertainty or multiplicity correction.
+Episodes, replay branches, and sampled rows are not independent replications.
+Forty arm/seed groups were verified to have identical scientific episode
+records across the three Tier-L reference resolutions. Those copies are never
+pooled as additional seeds. Degenerate intervals reflect identical observed
+seed outcomes, not certainty about other environments.
+
+All regret numbers below are raw reward units. Cumulative regret sums the
+episode value gaps through episode 10,000. “Late” means episodes 9001–10000,
+averaged per episode. Expected outcomes use exact policy evaluation, not sparse
+diagnostic rows or realized rollout averages.
+
+Evidence: results/rebuttal/coverage_summary.json,
+analysis_full/analysis_metadata.json, analysis_full/paired_differences.csv,
+supplementary/tier_l_repeated_reference_check.csv. Unless explicitly rooted,
+result paths below are relative to results/rebuttal/.
+
+2. Reuse, calibration, and the missing comparisons
+
+Mean cumulative pseudo-regret for the four original arms:
+
+Arm                         coefficient 1   coefficient 0.1   separately tuned
+Context replay                  11712.6             901.5               298.2
+Context without replay          12106.8            3500.2              1485.0
+Physical-state pooling          12136.8            9620.4              4857.4
+Statewise replay                12267.9           11863.6             11863.6
+
+At coefficient 1, context replay beats context without replay by 394.2
+[375.0, 412.5] cumulative units and physical pooling by 424.1 [406.1, 441.7].
+After separate tuning, the corresponding reductions are 1186.8
+[1177.8, 1195.8] and 4559.2 [4540.2, 4578.9]. Reuse gains therefore persist
+under both comparisons, while absolute performance changes dramatically.
+
+The full separately calibrated comparison is:
+
+Arm                       chosen c   cumulative mean [95% CI]       late gap
+Context replay                .03       298.2 [292.1, 304.8]          .004185
+Context without replay        .03      1485.0 [1476.3, 1492.9]        .057975
+Physical-state pooling        .03      4857.4 [4837.9, 4876.9]        .242376
+UCBVI-CH                    .0001     10105.6 [10091.8, 10119.6]      .681148
+Statewise replay               .1     11863.6 [11855.7, 11871.0]     1.197275
+State-action without replay    .1     12095.7 [12092.2, 12099.3]     1.214351
+
+Context replay, context without replay, physical pooling, and UCBVI select
+their grid's lower boundary. These are best choices within the declared grids,
+not established optima. No grid was expanded. UCBVI uses its own CH scaling,
+stationary state-action transition counts pooled across stages, and known
+rewards; it receives neither disturbance labels nor the replay map. Its
+coefficient is not numerically comparable to the internal planners' coefficients.
+
+The original four-arm ranking is unchanged at c=1, c=.1, and after separate
+tuning. It is not invariant across the sensitivity grid: at c=.25 physical
+pooling has cumulative regret 12503.8, versus 11903.5 for statewise replay.
+Thus the ranking at the requested comparisons survives, but blanket calibration
+robustness would be unjustified.
+
+The missing state-action ablation is worse than statewise replay by 232.1
+[224.3, 240.0] after their separate selections (both .1). Context pooling
+without replay improves over state-action without replay by 10610.7
+[10602.8, 10618.9]; context replay improves further over context without replay.
+UCBVI beats statewise replay by 1758.0 [1741.4, 1775.2], but context replay
+beats UCBVI by 9807.4 [9791.2, 9824.3]. These are benchmark-specific empirical
+comparisons under the declared information and calibration protocols.
+
+Evidence: report_tables/exact_comparison.csv,
+report_tables/main_paired_contrasts.csv, analysis_full/selected_scales.csv,
+analysis_full/group_metrics.csv (endpoint_episode=10000), the sensitivity
+figures in analysis_full/, and learning curves in diagnostics_full/.
+
+3. Clipping, Bellman error, and continuation spans
+
+At c=1 the late all-action clipping fractions are 30.242% for context replay,
+68.712% for context without replay, 76.961% for physical pooling, and 82.169%
+for statewise replay. After separate tuning they are 0%, 0.0005%, 0.1145%,
+and 67.164%. Each fraction's denominator is 10,000 executed stage-1–10 rows
+per seed in the final 1,000 episodes, including unseen and absorbing rows.
+
+Separate checkpoint diagnostics contain 2,020 trajectory rows per internal
+arm/seed over training, including absorbing rows. For context replay, clipping
+changes the greedy action in 26.783% [26.699%, 26.865%] of eligible rows at
+c=1, versus 0.245% [0.223%, 0.268%] at c=.03. Eligibility requires every
+action pool to have been seen: 1997–2000 eligible rows per seed at c=1 and
+1995–1999 at c=.03. For context without replay at c=1, only 1192–1210 of
+2020 rows are eligible, although 1993–2000 chosen-action pools are seen.
+Undefined unseen-pool errors are excluded, not recorded as zero or success.
+
+For context replay, the chosen continuation span divided by remaining horizon
+averages .06822 [.06665, .06986] at c=1 and .03133 [.03047, .03220] at c=.03.
+Terminal-stage fractions are defined as zero. These sampled spans are much
+smaller than the worst-case horizon envelope, but are not uniform bounds.
+
+The corresponding mean bonus is 1.59118 versus .05064, and mean signed
+directional Bellman error is -.000497 versus -.001406. The error is
+(true law minus empirical law) applied to the current optimistic continuation;
+signed averages can cancel and are not mean absolute errors. The bonus covers
+the directional error in 100% versus 99.695% [99.637%, 99.752%] of observed
+chosen-pool rows. At c=.03, sampled chosen-action local optimism violations
+occur in .302% of all sampled rows and value-optimism violations in .104%.
+These observations show substantial conservatism and clipping at c=1, alongside
+occasional failures after tuning. They neither certify optimism nor justify a
+new span-adaptive bonus. Clipped/unclipped action diagnostics hold continuation
+values fixed; they are not performance measurements of an unclipped learner.
+UCBVI has late clipping counters but no corresponding detailed row diagnostics.
+
+Evidence: supplementary/diagnostic_seed_summary.csv,
+supplementary/diagnostic_denominators.csv,
+diagnostics_full/diagnostics_by_job.csv,
+report_tables/diagnostic_comparison.png (also PDF).
+
+4. Approximate contexts and certified tolerance
+
+Only epsilon changed; the true smooth laws and replay map stayed fixed.
+The exhaustive audit over 600 physical states gives:
+
+m    original epsilon   tighter epsilon   actual max center radius   diameter
+2          .575000          .287500                .221988            .403282
+8          .143750          .071875                .055864            .094460
+14         .082143          .041071                .031888            .051164
+
+All tighter reference-radius bounds pass. The analytic cell-center allowance
+is .575/m; the planner still uses (H-h)*epsilon. The finite-grid measured radii
+are diagnostics and were not substituted into training. Total law error in
+Tier L includes sampling and pooling mismatch; it is not pure sampling error.
+
+At fixed c=.1, cumulative / late per-episode regret is:
+
+m     Context, original       Context, tighter          Physical reference
+2       9276.3 / .939171         9269.1 / .936534           6677.3 / .465017
+8       8029.1 / .775152         5330.0 / .413814           6677.3 / .465017
+14      6790.9 / .593919         4930.5 / .316837           6677.3 / .465017
+
+Tighter tolerance reduces cumulative regret by 7.2 [5.6, 8.8], 2699.1
+[2689.9, 2708.0], and 1860.4 [1852.8, 1867.3] at m=2,8,14 respectively.
+Physical pooling wins against original tolerance at every m. It also beats
+tighter m=2 by 2591.8 [2574.5, 2608.6]. Tighter context pooling beats physical
+pooling at m=8 by 1347.3 [1329.9, 1364.5] and at m=14 by 1746.8
+[1730.9, 1761.2], with lower late gaps too. Coarse m=2 is a clear negative
+result: halving a valid allowance is insufficient to recover good learning.
+The unchanged statewise reference has cumulative regret 8840.9 and late gap
+.861196. References are the same matched trajectories across m, not 60 seeds.
+
+Evidence: environment_audit.json, report_tables/tier_l_comparison.csv,
+report_tables/main_paired_contrasts.csv, report_tables/tier_l_comparison.png
+(also PDF), supplementary/tier_l_repeated_reference_check.csv.
+
+5. Reward, failure, power, and live steps
+
+Reward is in [0,1] per stage, hence [0,20] per episode. For separately tuned
+exact-context evaluation, final-1,000 mean outcomes are:
+
+Arm                      expected return   failure prob.   squared power  live steps
+Context replay                6.216314          .975617          5.625645    12.370250
+Context without replay        6.162524          .985146          5.686428    12.318120
+Physical-state pooling        5.978123          .927261          7.075679    12.714863
+UCBVI-CH                      5.539352          .967634          5.486398    11.475968
+Statewise replay              5.023224          .999785          3.377869     9.746882
+State-action without replay   5.006148         1.000000          2.687837     9.306869
+
+The exact-tier optimal expected return in this same late window is 6.220499.
+Thus context replay's .004185 late regret is a .004185 expected reward loss,
+not a failure probability or percentage. Its cumulative 298.2 corresponds to
+.029821 reward units per episode averaged across the entire training run.
+Its 97.56% failure probability remains high. Tuning improves reward without
+making this task a credible demonstration of real-world failure prevention.
+
+In Tier L at m=14, tighter context pooling has late return 5.692792, failure
+.978165, squared power 9.461633, and 13.812621 live steps. Physical pooling
+has return 5.544613, failure .961291, squared power 11.646598, and 14.662548
+live steps. Tighter context pooling wins on reward and uses less squared
+power, while physical pooling has lower failure and more live steps. Original
+m=14 context pooling has return 5.415710 and failure .994289. The Tier-L
+optimal late expected return is 6.009630.
+
+Power means the expected sum of squared normalized action power over live
+decisions, including the action causing failure and excluding absorbing-state
+actions. It is neither mean power nor calibrated physical energy. The audit's
+reward-optimal oracle itself has whole-schedule failure probabilities .976558
+(Tier E) and .992690 (Tier L). Those oracle figures average all 10,000 initial
+states in the schedule, not the final-1,000 window. This reinforces the
+distinction between the synthetic reward objective and safety outcomes.
+The compact tables retain seed-level confidence intervals for all outcomes.
+
+6. Serial timing and memory estimates
+
+Ten separately saved training runs (five seeds per coefficient) provide 30 frozen
+snapshots at 100, 1000, and 10000 episodes. Each method uses one warmup and
+seven measured repeats. Repeats are reduced to a within-snapshot median;
+means, standard errors, bootstrap intervals, and paired ratios then use five
+seed medians. All action/trajectory equivalence checks passed.
+
+At checkpoint 10,000, mean time in milliseconds [95% interval] is:
+
+c       Ambient-fresh            Component-fresh          Lazy
+1       20.154 [19.348,21.443]     .877 [.856,.907]          1.761 [1.702,1.856]
+.1      25.918 [25.329,26.650]     .892 [.870,.920]          1.728 [1.699,1.756]
+
+The paired ambient/lazy ratios are 11.440 [11.317,11.570] at c=1 and
+15.001 [14.780,15.240] at c=.1. The paired component/lazy ratios are .499
+[.489,.504] and .516 [.506,.527]. Ratios below one favor the baseline.
+Component-fresh is faster than lazy at all six coefficient/checkpoint
+conditions, even though at 10,000 episodes lazy evaluates 144 rows versus
+520 for component-fresh and 252,020 for ambient-fresh. Reduced row work does
+not establish a wall-clock advantage over the component implementation.
+
+At the final checkpoint, reported retained value-array payloads are 8,833,301
+bytes (ambient), 18,226 (component), and 3,456 (lazy). The lazy Python-cache estimate is
+55,872 bytes INCLUDING its owned 3,456-byte Q-array payload; do not add these
+figures. Component construction reports 1,976 bytes of workspace payload.
+All methods share 927,264 bytes of dense inputs; several Python objects and
+transient allocations are outside these estimates. These are retained-array/cache estimates, not
+measured peak RSS or complete process footprints.
+
+Timing covers cold checkpoint planner construction, planning, and H action
+queries. It excludes simulation, oracle evaluation, snapshot creation, and
+empirical-law updates. All learning, plotting, and analysis exited before
+serial timing. A saved quiet-machine gate waited for two clean ten-second
+intervals after background activity and swapping subsided. Ordinary operating
+system activity remains a limitation; this is one Apple M5/macOS machine and
+only five training seeds per timing condition, not an end-to-end speedup study.
+
+Evidence: runtime/timing_coverage.json, runtime/timing_summary.csv,
+runtime/timing_paired_ratios.csv, runtime/timing_seed_medians.csv,
+runtime/timing_summary.png (also PDF), and all ten runtime/seed*_c*.json files.
+
+7. Execution and compact-package provenance
+
+The completed campaign used a 10-core, 16-GiB Apple M5, Python 3.12.1, and one
+numerical-library thread per worker. Learning used four workers, apart from a
+brief six-worker trial that returned to four after memory warnings. No result
+was discarded and the frozen src/ tree was unchanged. Timing runs were serial.
+
+This compact package retains seed-level analyses, sampled learning curves,
+summary diagnostics, final figures, all ten raw timing files, source, tests,
+configurations and provenance. It omits raw learning episode histories,
+detailed checkpoint tables, redundant intermediate outputs and execution logs.
+Coverage and acceptance JSON records describe the original complete campaign;
+they do not imply omitted raw files are included here. README.txt maps claims
+to retained evidence; REPRODUCE.txt separates summary reanalysis from full reruns.
+
+Four selected coefficients are lower boundaries of their tested grids. No
+downward tuning extension was run. Tier-L comparisons use fixed coefficient
+0.1. Comparisons are conditional on these grids and settings, not evidence
+of globally optimal tuning. No new experiments were run for packaging.
+
+These experiments provide evidence about reuse, tuning, mismatch and computation
+in the supplied synthetic benchmark. They do not repair a numerically vacuous
+worst-case bound, certify reduced statistical coefficients, or physically
+calibrate the benchmark.

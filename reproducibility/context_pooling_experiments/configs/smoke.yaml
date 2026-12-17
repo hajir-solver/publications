@@ -1,0 +1,21 @@
+experiment:
+  name: smoke
+  tier: E
+  episodes: 10
+  horizon: 20
+  seed: 1
+  confidence_p: 0.05
+  workers: 1
+  output_mode: detailed
+
+environment:
+  width_points: 25
+  radial_bins: 24
+  mission_stake_C: 4
+  context_resolution_m: 4
+
+arms:
+  - nonlinear_context_replay
+  - physical_table_replay
+  - statewise_replay
+  - context_no_replay

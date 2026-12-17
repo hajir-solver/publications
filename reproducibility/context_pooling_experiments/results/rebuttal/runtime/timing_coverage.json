@@ -1,0 +1,53 @@
+{
+  "status": "complete_planned_grid",
+  "training_runs": 10,
+  "snapshots": 30,
+  "seeds_per_coefficient_checkpoint": 5,
+  "all_equivalence_checks": "passed",
+  "source_sha256": "aa35b261e4fc3225278f6d21a760a7dae2d84b93959de78cb2295db2bf7e43d0",
+  "files": [
+    {
+      "path": "results/rebuttal/runtime/seed201_c1.json",
+      "sha256": "b89081d62d1512cc20a80c60407ad2e7c104cc8b775126c0e8bae16d3ccfabfa"
+    },
+    {
+      "path": "results/rebuttal/runtime/seed201_c0.1.json",
+      "sha256": "9aa42be61feef0cfb49bae7089ef56760019e574faeb0ee2b789407ca29f94fc"
+    },
+    {
+      "path": "results/rebuttal/runtime/seed202_c1.json",
+      "sha256": "bb38e5230d8d77b760768ddcaf18dc0cf626a053072620d35825b6c6edfa8c87"
+    },
+    {
+      "path": "results/rebuttal/runtime/seed202_c0.1.json",
+      "sha256": "4085131df320ac48c7adfc10561a05f54592e4860fe620317323a0c0202e3b7f"
+    },
+    {
+      "path": "results/rebuttal/runtime/seed203_c1.json",
+      "sha256": "96498497037f7eb6f0a408ebb6dacf358aee27252ff4765bd2cfbe5aa651b154"
+    },
+    {
+      "path": "results/rebuttal/runtime/seed203_c0.1.json",
+      "sha256": "330e1759024c7688214de5f3380787c0bd5785343376567ae0951d88fff14235"
+    },
+    {
+      "path": "results/rebuttal/runtime/seed204_c1.json",
+      "sha256": "ef5161f335ca2f23c0b1b4db3a7cbce765c2c76d9855da938f5ee951b737b15f"
+    },
+    {
+      "path": "results/rebuttal/runtime/seed204_c0.1.json",
+      "sha256": "a192c61572900e09f2b74adad79f4789e0dbbe1fcde40ac8e2a45a2d03c96ec5"
+    },
+    {
+      "path": "results/rebuttal/runtime/seed205_c1.json",
+      "sha256": "31c04ed4cff24622a3477557fdc996fef75fe8e8e685427337e4f5b2db85453e"
+    },
+    {
+      "path": "results/rebuttal/runtime/seed205_c0.1.json",
+      "sha256": "1bd0572ea9c4ff8611306dcfb1fa106156a0d3f28fa239581c3afcce262b7143"
+    }
+  ],
+  "aggregation": "Median of seven repeats within each snapshot; mean, SE, percentile bootstrap 95% CI across five independent seed medians. Ratios are paired by seed.",
+  "timing_scope": "Checkpoint cold planner construction, Bellman planning and H action queries; excludes simulation, oracle evaluation, snapshot construction and empirical-law updates.",
+  "memory_scope": "Retained-array/cache estimates, not measured peak RSS."
+}

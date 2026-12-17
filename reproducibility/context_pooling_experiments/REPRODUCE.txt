@@ -1,0 +1,113 @@
+REANALYSIS AND OPTIONAL FULL REPRODUCTION
+
+Run from the extracted context_pooling_experiments directory in bash.
+Python 3.12 is required. No GPU or external dataset is needed. Dependencies
+are not bundled; a fresh install requires access to the declared packages.
+
+1. INSTALL / PREFLIGHT
+
+  python3.12 -m venv .venv
+  .venv/bin/python -m pip install -e '.[dev]'
+  export MPLCONFIGDIR="$PWD/.cache/matplotlib"
+  export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+  export MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 PYTHONUNBUFFERED=1
+  .venv/bin/python scripts/check_setup.py
+  PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -m pytest -q
+
+Verify delivered hashes before regenerating files in place:
+  shasum -a 256 -c SHA256SUMS
+On Linux use sha256sum -c SHA256SUMS instead. New plots/metadata can legitimately
+differ from their delivered hashes. Keep the delivery copy unchanged if desired.
+
+2. REANALYZE RETAINED SEED RESULTS (NO EXPERIMENTS)
+
+  .venv/bin/python scripts/reanalyze_compact.py --output-directory reanalysis
+
+This validates manifest/job/endpoint coverage and reconstructs group statistics,
+calibration selections, selected evaluations and paired comparisons in a NEW
+directory. It does not revalidate omitted episodes or reconstruct diagnostic
+rows. See --help for optional paired-seed output and input-path arguments.
+
+3. REBUILD TABLES / FIGURES FROM INCLUDED DATA (NO EXPERIMENTS)
+
+These commands overwrite derived outputs; use a copy if preserving delivery
+hashes matters:
+
+  .venv/bin/python scripts/build_report_tables.py
+  .venv/bin/python scripts/plot_report_figures.py
+  .venv/bin/python scripts/campaign_support.py summarize-timing
+
+The first two regenerate final comparison tables and Tier-L/diagnostic figures.
+The third reconstructs timing summaries from ten included raw timing files.
+It does not run timing experiments. Learning/sensitivity figures are also saved.
+Do not run supplementary_analysis.py, raw coverage, analyze_rebuttal.py or
+summarize_rebuttal_diagnostics.py on this compact dataset: they require omitted
+learning raw files. Those entrypoints support the full reproduction below.
+
+4. OPTIONAL FULL RAW REPRODUCTION (MULTI-HOUR COMPUTATION)
+
+First make a new code-only folder, preserving every delivered result:
+
+  python3 - <<'PY'
+from pathlib import Path
+import shutil
+source = Path.cwd()
+target = source.parent / 'context_pooling_fresh_reproduction'
+target.mkdir(exist_ok=False)
+for name in ('src', 'scripts', 'configs', 'tests', 'docs'):
+    shutil.copytree(source/name, target/name,
+                    ignore=shutil.ignore_patterns('__pycache__', '*.pyc'))
+for name in ('pyproject.toml', 'SOURCE_REVISION'):
+    shutil.copyfile(source/name, target/name)
+print(target)
+PY
+  cd ../context_pooling_fresh_reproduction
+
+Install and set environment variables as in section 1. Use four learning
+workers and one numerical-library thread each. Run these commands sequentially:
+
+  set -euo pipefail
+  .venv/bin/python scripts/run_rebuttal.py --config configs/rebuttal_core.yaml --output results/rebuttal --workers 4
+  .venv/bin/python scripts/analyze_rebuttal.py --manifest results/rebuttal/manifest_rebuttal_core.json --raw-directory results/rebuttal/raw --output-directory results/rebuttal/analysis_core --plots
+  .venv/bin/python scripts/run_rebuttal.py --config configs/rebuttal_full.yaml --output results/rebuttal --study exact --split calibration --workers 4
+  .venv/bin/python scripts/freeze_calibration.py
+  .venv/bin/python scripts/run_rebuttal.py --config configs/rebuttal_full.yaml --output results/rebuttal --study exact --split evaluation --workers 4
+  .venv/bin/python scripts/run_rebuttal.py --config configs/rebuttal_full.yaml --output results/rebuttal --study approximate --workers 4
+  .venv/bin/python scripts/analyze_rebuttal.py --manifest results/rebuttal/manifest_rebuttal_full.json --raw-directory results/rebuttal/raw --output-directory results/rebuttal/analysis_full --plots
+  .venv/bin/python scripts/summarize_rebuttal_diagnostics.py --raw-directory results/rebuttal/raw --output-directory results/rebuttal/diagnostics_full --plots
+  .venv/bin/python scripts/audit_rebuttal_environment.py --output results/rebuttal/environment_audit.json
+  .venv/bin/python scripts/campaign_support.py coverage
+  .venv/bin/python scripts/supplementary_analysis.py
+  .venv/bin/python scripts/build_report_tables.py
+  .venv/bin/python scripts/plot_report_figures.py
+
+Expected: 865 unique learning jobs; Phase C reuses the 160 core jobs. Preserve
+the same output root and frozen source to resume valid atomic results. Changed
+scientific source requires a separate campaign. Final analysis requires a
+complete grid; do not bypass it with --exploratory. Run core analysis before
+full-suite jobs accumulate; on restart use the saved core analysis or the
+campaign_support.py core-view helper and its filtered raw directory.
+
+5. OPTIONAL TIMING REPRODUCTION
+
+Wait until learning/analysis have exited and unrelated heavy computation has
+stopped. In the fresh reproduction folder, run ten timing units SERIALLY:
+
+  mkdir -p results/rebuttal/runtime
+  .venv/bin/python - <<'PY'
+from pathlib import Path
+from context_replay.rebuttal import source_fingerprint
+Path('results/rebuttal/runtime/source_sha256.txt').write_text(source_fingerprint()+'\n')
+PY
+  for seed in 201 202 203 204 205; do
+    for coefficient in 1 0.1; do
+      .venv/bin/python scripts/run_rebuttal_runtime.py --episodes 10000 --checkpoints 100 1000 10000 --seed "$seed" --bonus-scales "$coefficient" --repeats 7 --warmups 1 --output "results/rebuttal/runtime/seed${seed}_c${coefficient}.json"
+    done
+  done
+  .venv/bin/python scripts/campaign_support.py summarize-timing
+
+Expected: ten files, 30 equivalent snapshots. Milliseconds vary with machine
+and load. On restart, validate existing units' configuration and three passed
+snapshots before skipping them. Preserve partial outputs before restarting
+only the incomplete unit. Timing has no within-file resume and protects
+existing files/journals; never blanket-overwrite successful timing units.

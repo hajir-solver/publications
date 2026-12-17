@@ -1,0 +1,11 @@
+All numbers derive from the strict 865-job full analysis, at K=10000.
+Means and pointwise 95% percentile-bootstrap intervals use 20 whole evaluation seeds.
+Paired differences use matched seed differences, with direction explicitly recorded.
+Selected scales exactly match the calibration-only snapshot recorded before Phase C.
+Intervals after calibration are conditional on the selected coefficient.
+The final-1000 window is episodes 9001–10000. Regret is in raw reward units.
+Power is the expected sum of squared normalized power on live decisions, including
+the action causing failure and excluding actions after absorption.
+Each Tier-L resolution is a separate matched comparison. Physical/statewise copies
+across resolutions are not independent replications.
+UCBVI and internal coefficients have different confidence normalizations.

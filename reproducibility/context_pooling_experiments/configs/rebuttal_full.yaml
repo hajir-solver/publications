@@ -1,0 +1,131 @@
+schema_version: 1
+description: 'Complete prospective rebuttal suite; original simulator and initial-state
+  schedule. Calibration objective: mean cumulative pseudo-regret at K; exact ties
+  prefer larger coefficient.'
+common:
+  episodes: 10000
+  horizon: 20
+  c_max: 20
+  confidence_p: 0.05
+  diagnostics_every: 100
+groups:
+- study: exact
+  tier: E
+  arms:
+  - nonlinear_context_replay
+  - physical_table_replay
+  - statewise_replay
+  - context_no_replay
+  - state_action_no_replay
+  scales:
+  - 0.03
+  - 0.1
+  - 0.25
+  - 1.0
+  seeds: &id001
+    calibration:
+    - 101
+    - 102
+    - 103
+    - 104
+    - 105
+    evaluation:
+    - 201
+    - 202
+    - 203
+    - 204
+    - 205
+    - 206
+    - 207
+    - 208
+    - 209
+    - 210
+    - 211
+    - 212
+    - 213
+    - 214
+    - 215
+    - 216
+    - 217
+    - 218
+    - 219
+    - 220
+- study: exact
+  tier: E
+  arms:
+  - ucbvi_ch
+  scales:
+  - 0.0001
+  - 0.001
+  - 0.01
+  - 0.1
+  - 1.0
+  seeds: *id001
+- study: approximate
+  tier: L
+  arms:
+  - nonlinear_context_replay
+  resolutions:
+  - 2
+  - 8
+  - 14
+  scales:
+  - 0.1
+  tolerance_modes:
+  - original
+  - cell_center
+  seeds:
+    evaluation:
+    - 201
+    - 202
+    - 203
+    - 204
+    - 205
+    - 206
+    - 207
+    - 208
+    - 209
+    - 210
+    - 211
+    - 212
+    - 213
+    - 214
+    - 215
+    - 216
+    - 217
+    - 218
+    - 219
+    - 220
+- study: approximate
+  tier: L
+  arms:
+  - physical_table_replay
+  - statewise_replay
+  resolutions:
+  - 2
+  - 8
+  - 14
+  scales:
+  - 0.1
+  seeds:
+    evaluation:
+    - 201
+    - 202
+    - 203
+    - 204
+    - 205
+    - 206
+    - 207
+    - 208
+    - 209
+    - 210
+    - 211
+    - 212
+    - 213
+    - 214
+    - 215
+    - 216
+    - 217
+    - 218
+    - 219
+    - 220

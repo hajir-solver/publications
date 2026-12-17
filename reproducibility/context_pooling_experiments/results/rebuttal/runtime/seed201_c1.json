@@ -1,0 +1,1088 @@
+{
+  "completed_utc": "2026-11-01T01:24:28.164643+00:00",
+  "config": {
+    "bonus_scales": [
+      1.0
+    ],
+    "c_max": 20,
+    "checkpoints": [
+      100,
+      1000,
+      10000
+    ],
+    "context_resolution": 4,
+    "episodes": 10000,
+    "failure_probability": 0.05,
+    "horizon": 20,
+    "pooling_mode": "context_replay",
+    "repeats": 7,
+    "seeds": [
+      201
+    ],
+    "tier": "E",
+    "warmups": 1
+  },
+  "experiment": "frozen_snapshot_runtime",
+  "metadata": {
+    "clock": "perf_counter_ns",
+    "full_paper_configuration": false,
+    "numpy": "2.5.1",
+    "oracle_evaluation_performed": false,
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "processor": "arm",
+    "python": "3.12.1 | packaged by Anaconda, Inc. | (main, Jan 19 2024, 09:45:58) [Clang 14.0.6 ]",
+    "shared_setup_seconds": 0.18977541697677225,
+    "statistical_unit": "training seed; timing repeats are not independent seeds"
+  },
+  "schema_version": 1,
+  "seed_summaries": [
+    {
+      "bonus_scale": 1.0,
+      "completed_training_episodes": 100,
+      "component_fresh_over_lazy_seed_ratios": [
+        0.6737794885845703
+      ],
+      "independent_seed_count": 1,
+      "methods": {
+        "ambient_fresh": {
+          "seed_medians_seconds": [
+            0.016492125
+          ],
+          "summary_across_seed_medians": {
+            "iqr_seconds": 0.0,
+            "median_seconds": 0.016492125,
+            "q25_seconds": 0.016492125,
+            "q75_seconds": 0.016492125
+          }
+        },
+        "component_fresh": {
+          "seed_medians_seconds": [
+            0.0009025
+          ],
+          "summary_across_seed_medians": {
+            "iqr_seconds": 0.0,
+            "median_seconds": 0.0009025,
+            "q25_seconds": 0.0009025,
+            "q75_seconds": 0.0009025
+          }
+        },
+        "lazy": {
+          "seed_medians_seconds": [
+            0.001339459
+          ],
+          "summary_across_seed_medians": {
+            "iqr_seconds": 0.0,
+            "median_seconds": 0.001339459,
+            "q25_seconds": 0.001339459,
+            "q75_seconds": 0.001339459
+          }
+        }
+      },
+      "paired_ratio_summary": {
+        "iqr": 0.0,
+        "median": 0.6737794885845703,
+        "q25": 0.6737794885845703,
+        "q75": 0.6737794885845703
+      },
+      "seeds": [
+        201
+      ]
+    },
+    {
+      "bonus_scale": 1.0,
+      "completed_training_episodes": 1000,
+      "component_fresh_over_lazy_seed_ratios": [
+        0.8101475514377653
+      ],
+      "independent_seed_count": 1,
+      "methods": {
+        "ambient_fresh": {
+          "seed_medians_seconds": [
+            0.017550542
+          ],
+          "summary_across_seed_medians": {
+            "iqr_seconds": 0.0,
+            "median_seconds": 0.017550542,
+            "q25_seconds": 0.017550542,
+            "q75_seconds": 0.017550542
+          }
+        },
+        "component_fresh": {
+          "seed_medians_seconds": [
+            0.000884208
+          ],
+          "summary_across_seed_medians": {
+            "iqr_seconds": 0.0,
+            "median_seconds": 0.000884208,
+            "q25_seconds": 0.000884208,
+            "q75_seconds": 0.000884208
+          }
+        },
+        "lazy": {
+          "seed_medians_seconds": [
+            0.001091416
+          ],
+          "summary_across_seed_medians": {
+            "iqr_seconds": 0.0,
+            "median_seconds": 0.001091416,
+            "q25_seconds": 0.001091416,
+            "q75_seconds": 0.001091416
+          }
+        }
+      },
+      "paired_ratio_summary": {
+        "iqr": 0.0,
+        "median": 0.8101475514377653,
+        "q25": 0.8101475514377653,
+        "q75": 0.8101475514377653
+      },
+      "seeds": [
+        201
+      ]
+    },
+    {
+      "bonus_scale": 1.0,
+      "completed_training_episodes": 10000,
+      "component_fresh_over_lazy_seed_ratios": [
+        0.48060860017432094
+      ],
+      "independent_seed_count": 1,
+      "methods": {
+        "ambient_fresh": {
+          "seed_medians_seconds": [
+            0.022641875
+          ],
+          "summary_across_seed_medians": {
+            "iqr_seconds": 0.0,
+            "median_seconds": 0.022641875,
+            "q25_seconds": 0.022641875,
+            "q75_seconds": 0.022641875
+          }
+        },
+        "component_fresh": {
+          "seed_medians_seconds": [
+            0.000934083
+          ],
+          "summary_across_seed_medians": {
+            "iqr_seconds": 0.0,
+            "median_seconds": 0.000934083,
+            "q25_seconds": 0.000934083,
+            "q75_seconds": 0.000934083
+          }
+        },
+        "lazy": {
+          "seed_medians_seconds": [
+            0.001943542
+          ],
+          "summary_across_seed_medians": {
+            "iqr_seconds": 0.0,
+            "median_seconds": 0.001943542,
+            "q25_seconds": 0.001943542,
+            "q75_seconds": 0.001943542
+          }
+        }
+      },
+      "paired_ratio_summary": {
+        "iqr": 0.0,
+        "median": 0.48060860017432094,
+        "q25": 0.48060860017432094,
+        "q75": 0.48060860017432094
+      },
+      "seeds": [
+        201
+      ]
+    }
+  ],
+  "snapshots": [
+    {
+      "bonus_scale": 1.0,
+      "completed_training_episodes": 100,
+      "component_state_ids": [
+        94,
+        598,
+        1102,
+        1606,
+        2110,
+        2614,
+        3118,
+        3622,
+        4126,
+        4630,
+        5134,
+        5638,
+        6142,
+        6646,
+        7150,
+        7654,
+        8158,
+        8662,
+        9166,
+        9670,
+        10174,
+        10678,
+        11182,
+        11686,
+        12190,
+        12600
+      ],
+      "confidence": 20.80760698538016,
+      "episode_budget_in_confidence": 10000,
+      "equivalence": {
+        "checked_component_rows": 520,
+        "checked_lazy_rows": 121,
+        "identical_actions_and_trajectories": true,
+        "max_absolute_q_error": 0.0,
+        "status": "passed"
+      },
+      "excluded_from_timing": [
+        "shared known-model construction",
+        "snapshot construction",
+        "simulation",
+        "oracle evaluation",
+        "empirical pool updates",
+        "equivalence checks",
+        "memory/work accounting"
+      ],
+      "initial_state_id": 8158,
+      "memory_scope": "retained value array/cache estimates plus separately labeled component construction workspace; not peak RSS or peak allocation; excludes shared inputs, transient backup arrays and allocator overhead",
+      "methods": {
+        "ambient_fresh": {
+          "iqr_seconds": 0.0012217289999999978,
+          "median_seconds": 0.016492125,
+          "memory_estimates": {
+            "retained_value_array_payload_bytes": 8833301
+          },
+          "q25_seconds": 0.015661,
+          "q75_seconds": 0.016882729,
+          "samples_seconds": [
+            0.016492125,
+            0.0155615,
+            0.015199333,
+            0.016907416,
+            0.016858042,
+            0.01792675,
+            0.0157605
+          ],
+          "work": {
+            "all_actions_zero_count_rows": 136840,
+            "cache_hits": null,
+            "computed_rows": 252020,
+            "distinct_successor_stage_state_rows": 115876,
+            "empirical_law_updates_during_timing": 0,
+            "physical_observations_used_during_timing": 0,
+            "positive_count_action_backups": 345540,
+            "positive_terminal_action_backups": 3,
+            "refresh_requests": null,
+            "replay_successor_table_lookups": 1036620,
+            "terminal_rows": 12601,
+            "weighted_nonterminal_replay_terms": 1036611
+          }
+        },
+        "component_fresh": {
+          "iqr_seconds": 6.402100000000004e-05,
+          "median_seconds": 0.0009025,
+          "memory_estimates": {
+            "component_construction_workspace_array_payload_bytes": 1976,
+            "retained_value_array_payload_bytes": 18226
+          },
+          "q25_seconds": 0.0008501455,
+          "q75_seconds": 0.0009141665000000001,
+          "samples_seconds": [
+            0.000838791,
+            0.000920958,
+            0.000924208,
+            0.0009025,
+            0.00083025,
+            0.0008615,
+            0.000907375
+          ],
+          "work": {
+            "all_actions_zero_count_rows": 312,
+            "cache_hits": null,
+            "computed_rows": 520,
+            "distinct_successor_stage_state_rows": 211,
+            "empirical_law_updates_during_timing": 0,
+            "physical_observations_used_during_timing": 0,
+            "positive_count_action_backups": 624,
+            "positive_terminal_action_backups": 3,
+            "refresh_requests": null,
+            "replay_successor_table_lookups": 1872,
+            "terminal_rows": 26,
+            "weighted_nonterminal_replay_terms": 1863
+          }
+        },
+        "lazy": {
+          "iqr_seconds": 4.860499999999974e-05,
+          "median_seconds": 0.001339459,
+          "memory_estimates": {
+            "retained_python_cache_bytes_estimate": 48484,
+            "retained_value_array_payload_bytes": 2904
+          },
+          "q25_seconds": 0.0013302915000000001,
+          "q75_seconds": 0.0013788964999999999,
+          "samples_seconds": [
+            0.001331292,
+            0.001339459,
+            0.001387084,
+            0.001329291,
+            0.001461375,
+            0.001324167,
+            0.001370709
+          ],
+          "work": {
+            "all_actions_zero_count_rows": 9,
+            "cache_hits": 898,
+            "computed_rows": 121,
+            "distinct_successor_stage_state_rows": 120,
+            "empirical_law_updates_during_timing": 0,
+            "physical_observations_used_during_timing": 0,
+            "positive_count_action_backups": 336,
+            "positive_terminal_action_backups": 3,
+            "refresh_requests": 1019,
+            "replay_successor_table_lookups": 999,
+            "terminal_rows": 1,
+            "weighted_nonterminal_replay_terms": 999
+          }
+        }
+      },
+      "paired_median_ratios": {
+        "ambient_fresh_over_lazy": 12.312526923183166,
+        "component_fresh_over_lazy": 0.6737794885845703
+      },
+      "physical_observations_in_snapshot": 2000,
+      "probe_episode": 101,
+      "repeats": 7,
+      "seed": 201,
+      "shared_input_array_bytes": 927264,
+      "snapshot_category_count_sha256": "5f2ccc4953d211b16268ab8ae27353c3e477593947041f353f49675fc981a7b7",
+      "snapshot_visit_count_sha256": "754066beaca59cbdae33c6b67a28c95cc392dddf11bfb8564b5e69189f797fde",
+      "timing_orders": [
+        [
+          "ambient_fresh",
+          "component_fresh",
+          "lazy"
+        ],
+        [
+          "lazy",
+          "component_fresh",
+          "ambient_fresh"
+        ],
+        [
+          "component_fresh",
+          "ambient_fresh",
+          "lazy"
+        ],
+        [
+          "lazy",
+          "ambient_fresh",
+          "component_fresh"
+        ],
+        [
+          "component_fresh",
+          "ambient_fresh",
+          "lazy"
+        ],
+        [
+          "lazy",
+          "component_fresh",
+          "ambient_fresh"
+        ],
+        [
+          "lazy",
+          "component_fresh",
+          "ambient_fresh"
+        ]
+      ],
+      "timing_scope": "cold planner construction, Bellman planning, and H action queries",
+      "trajectory": {
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "disturbances": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "states": [
+          8158,
+          8662,
+          9166,
+          9670,
+          10174,
+          10678,
+          11182,
+          11686,
+          12600,
+          12600,
+          12600,
+          12600,
+          12600,
+          12600,
+          12600,
+          12600,
+          12600,
+          12600,
+          12600,
+          12600,
+          12600
+        ]
+      },
+      "uniforms": [
+        0.9559605865608801,
+        0.354888857826952,
+        0.029462022957824407,
+        0.8580683883742554,
+        0.8901452164887171,
+        0.46374516500376184,
+        0.8850650980985201,
+        0.5749910583948168,
+        0.4147205994502937,
+        0.8488537485608723,
+        0.3092147425644326,
+        0.363615525799172,
+        0.13177205542755543,
+        0.05365113836145963,
+        0.3236754841235644,
+        0.8290317495649666,
+        0.01796182040272032,
+        0.6368150985070642,
+        0.8623290845440137,
+        0.4907835076064474
+      ],
+      "warmups": 1
+    },
+    {
+      "bonus_scale": 1.0,
+      "completed_training_episodes": 1000,
+      "component_state_ids": [
+        231,
+        735,
+        1239,
+        1743,
+        2247,
+        2751,
+        3255,
+        3759,
+        4263,
+        4767,
+        5271,
+        5775,
+        6279,
+        6783,
+        7287,
+        7791,
+        8295,
+        8799,
+        9303,
+        9807,
+        10311,
+        10815,
+        11319,
+        11823,
+        12327,
+        12600
+      ],
+      "confidence": 20.80760698538016,
+      "episode_budget_in_confidence": 10000,
+      "equivalence": {
+        "checked_component_rows": 520,
+        "checked_lazy_rows": 100,
+        "identical_actions_and_trajectories": true,
+        "max_absolute_q_error": 0.0,
+        "status": "passed"
+      },
+      "excluded_from_timing": [
+        "shared known-model construction",
+        "snapshot construction",
+        "simulation",
+        "oracle evaluation",
+        "empirical pool updates",
+        "equivalence checks",
+        "memory/work accounting"
+      ],
+      "initial_state_id": 6783,
+      "memory_scope": "retained value array/cache estimates plus separately labeled component construction workspace; not peak RSS or peak allocation; excludes shared inputs, transient backup arrays and allocator overhead",
+      "methods": {
+        "ambient_fresh": {
+          "iqr_seconds": 0.0004582084999999979,
+          "median_seconds": 0.017550542,
+          "memory_estimates": {
+            "retained_value_array_payload_bytes": 8833301
+          },
+          "q25_seconds": 0.017187458500000002,
+          "q75_seconds": 0.017645667,
+          "samples_seconds": [
+            0.017626042,
+            0.01732875,
+            0.017665292,
+            0.016651166,
+            0.017550542,
+            0.017742,
+            0.017046167
+          ],
+          "work": {
+            "all_actions_zero_count_rows": 128398,
+            "cache_hits": null,
+            "computed_rows": 252020,
+            "distinct_successor_stage_state_rows": 124066,
+            "empirical_law_updates_during_timing": 0,
+            "physical_observations_used_during_timing": 0,
+            "positive_count_action_backups": 370866,
+            "positive_terminal_action_backups": 3,
+            "refresh_requests": null,
+            "replay_successor_table_lookups": 1112598,
+            "terminal_rows": 12601,
+            "weighted_nonterminal_replay_terms": 1112589
+          }
+        },
+        "component_fresh": {
+          "iqr_seconds": 2.2729499999999932e-05,
+          "median_seconds": 0.000884208,
+          "memory_estimates": {
+            "component_construction_workspace_array_payload_bytes": 1976,
+            "retained_value_array_payload_bytes": 18226
+          },
+          "q25_seconds": 0.000873625,
+          "q75_seconds": 0.0008963545,
+          "samples_seconds": [
+            0.000901084,
+            0.000878625,
+            0.000852916,
+            0.000891625,
+            0.000931208,
+            0.000884208,
+            0.000868625
+          ],
+          "work": {
+            "all_actions_zero_count_rows": 296,
+            "cache_hits": null,
+            "computed_rows": 520,
+            "distinct_successor_stage_state_rows": 227,
+            "empirical_law_updates_during_timing": 0,
+            "physical_observations_used_during_timing": 0,
+            "positive_count_action_backups": 672,
+            "positive_terminal_action_backups": 3,
+            "refresh_requests": null,
+            "replay_successor_table_lookups": 2016,
+            "terminal_rows": 26,
+            "weighted_nonterminal_replay_terms": 2007
+          }
+        },
+        "lazy": {
+          "iqr_seconds": 4.012450000000006e-05,
+          "median_seconds": 0.001091416,
+          "memory_estimates": {
+            "retained_python_cache_bytes_estimate": 41908,
+            "retained_value_array_payload_bytes": 2400
+          },
+          "q25_seconds": 0.0010699585,
+          "q75_seconds": 0.001110083,
+          "samples_seconds": [
+            0.001065917,
+            0.00105675,
+            0.00113325,
+            0.001091416,
+            0.001114708,
+            0.001074,
+            0.001105458
+          ],
+          "work": {
+            "all_actions_zero_count_rows": 12,
+            "cache_hits": 703,
+            "computed_rows": 100,
+            "distinct_successor_stage_state_rows": 99,
+            "empirical_law_updates_during_timing": 0,
+            "physical_observations_used_during_timing": 0,
+            "positive_count_action_backups": 264,
+            "positive_terminal_action_backups": 3,
+            "refresh_requests": 803,
+            "replay_successor_table_lookups": 783,
+            "terminal_rows": 1,
+            "weighted_nonterminal_replay_terms": 783
+          }
+        }
+      },
+      "paired_median_ratios": {
+        "ambient_fresh_over_lazy": 16.08052474949973,
+        "component_fresh_over_lazy": 0.8101475514377653
+      },
+      "physical_observations_in_snapshot": 20000,
+      "probe_episode": 1001,
+      "repeats": 7,
+      "seed": 201,
+      "shared_input_array_bytes": 927264,
+      "snapshot_category_count_sha256": "243b6dd78175c98528fafaf642a6e97ec0ea42809dde0c0c1faddd645bb438c5",
+      "snapshot_visit_count_sha256": "5bb25c08d166416b5f13a573170a38a00e8e8618bbbf8de001f728493b30bea4",
+      "timing_orders": [
+        [
+          "lazy",
+          "ambient_fresh",
+          "component_fresh"
+        ],
+        [
+          "component_fresh",
+          "ambient_fresh",
+          "lazy"
+        ],
+        [
+          "component_fresh",
+          "ambient_fresh",
+          "lazy"
+        ],
+        [
+          "lazy",
+          "component_fresh",
+          "ambient_fresh"
+        ],
+        [
+          "lazy",
+          "component_fresh",
+          "ambient_fresh"
+        ],
+        [
+          "lazy",
+          "component_fresh",
+          "ambient_fresh"
+        ],
+        [
+          "lazy",
+          "ambient_fresh",
+          "component_fresh"
+        ]
+      ],
+      "timing_scope": "cold planner construction, Bellman planning, and H action queries",
+      "trajectory": {
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "disturbances": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "states": [
+          6783,
+          7287,
+          7791,
+          8295,
+          8799,
+          9303,
+          9807,
+          10311,
+          10815,
+          11319,
+          11823,
+          12327,
+          12600,
+          12600,
+          12600,
+          12600,
+          12600,
+          12600,
+          12600,
+          12600,
+          12600
+        ]
+      },
+      "uniforms": [
+        0.40429338367002765,
+        0.3123966755454256,
+        0.9077696093669299,
+        0.16392790138207347,
+        0.4521127878366419,
+        0.9359004573480955,
+        0.4781177039220059,
+        0.6650833048949032,
+        0.8987944110958186,
+        0.615622356415995,
+        0.4259205657964823,
+        0.8507112714031593,
+        0.34487306292399267,
+        0.5219659124255667,
+        0.23848307151915227,
+        0.030090739732150706,
+        0.31196707509406185,
+        0.9858758265995611,
+        0.605192904228163,
+        0.5757108524482414
+      ],
+      "warmups": 1
+    },
+    {
+      "bonus_scale": 1.0,
+      "completed_training_episodes": 10000,
+      "component_state_ids": [
+        221,
+        725,
+        1229,
+        1733,
+        2237,
+        2741,
+        3245,
+        3749,
+        4253,
+        4757,
+        5261,
+        5765,
+        6269,
+        6773,
+        7277,
+        7781,
+        8285,
+        8789,
+        9293,
+        9797,
+        10301,
+        10805,
+        11309,
+        11813,
+        12317,
+        12600
+      ],
+      "confidence": 20.80760698538016,
+      "episode_budget_in_confidence": 10000,
+      "equivalence": {
+        "checked_component_rows": 520,
+        "checked_lazy_rows": 144,
+        "identical_actions_and_trajectories": true,
+        "max_absolute_q_error": 0.0,
+        "status": "passed"
+      },
+      "excluded_from_timing": [
+        "shared known-model construction",
+        "snapshot construction",
+        "simulation",
+        "oracle evaluation",
+        "empirical pool updates",
+        "equivalence checks",
+        "memory/work accounting"
+      ],
+      "initial_state_id": 9293,
+      "memory_scope": "retained value array/cache estimates plus separately labeled component construction workspace; not peak RSS or peak allocation; excludes shared inputs, transient backup arrays and allocator overhead",
+      "methods": {
+        "ambient_fresh": {
+          "iqr_seconds": 0.0003249165000000012,
+          "median_seconds": 0.022641875,
+          "memory_estimates": {
+            "retained_value_array_payload_bytes": 8833301
+          },
+          "q25_seconds": 0.022441271,
+          "q75_seconds": 0.0227661875,
+          "samples_seconds": [
+            0.02278825,
+            0.022255375,
+            0.022641875,
+            0.022627167,
+            0.022864875,
+            0.022744125,
+            0.022223125
+          ],
+          "work": {
+            "all_actions_zero_count_rows": 102148,
+            "cache_hits": null,
+            "computed_rows": 252020,
+            "distinct_successor_stage_state_rows": 147145,
+            "empirical_law_updates_during_timing": 0,
+            "physical_observations_used_during_timing": 0,
+            "positive_count_action_backups": 449616,
+            "positive_terminal_action_backups": 9516,
+            "refresh_requests": null,
+            "replay_successor_table_lookups": 1348848,
+            "terminal_rows": 12601,
+            "weighted_nonterminal_replay_terms": 1320300
+          }
+        },
+        "component_fresh": {
+          "iqr_seconds": 0.00020337549999999995,
+          "median_seconds": 0.000934083,
+          "memory_estimates": {
+            "component_construction_workspace_array_payload_bytes": 1976,
+            "retained_value_array_payload_bytes": 18226
+          },
+          "q25_seconds": 0.0009168329999999999,
+          "q75_seconds": 0.0011202084999999999,
+          "samples_seconds": [
+            0.000904083,
+            0.000996875,
+            0.000900792,
+            0.001243542,
+            0.001449375,
+            0.000929583,
+            0.000934083
+          ],
+          "work": {
+            "all_actions_zero_count_rows": 228,
+            "cache_hits": null,
+            "computed_rows": 520,
+            "distinct_successor_stage_state_rows": 286,
+            "empirical_law_updates_during_timing": 0,
+            "physical_observations_used_during_timing": 0,
+            "positive_count_action_backups": 876,
+            "positive_terminal_action_backups": 30,
+            "refresh_requests": null,
+            "replay_successor_table_lookups": 2628,
+            "terminal_rows": 26,
+            "weighted_nonterminal_replay_terms": 2538
+          }
+        },
+        "lazy": {
+          "iqr_seconds": 0.0001951040000000002,
+          "median_seconds": 0.001943542,
+          "memory_estimates": {
+            "retained_python_cache_bytes_estimate": 55872,
+            "retained_value_array_payload_bytes": 3456
+          },
+          "q25_seconds": 0.0018185415,
+          "q75_seconds": 0.0020136455000000003,
+          "samples_seconds": [
+            0.001780833,
+            0.001836083,
+            0.001801,
+            0.001966666,
+            0.002444875,
+            0.001943542,
+            0.002060625
+          ],
+          "work": {
+            "all_actions_zero_count_rows": 0,
+            "cache_hits": 1100,
+            "computed_rows": 144,
+            "distinct_successor_stage_state_rows": 143,
+            "empirical_law_updates_during_timing": 0,
+            "physical_observations_used_during_timing": 0,
+            "positive_count_action_backups": 432,
+            "positive_terminal_action_backups": 24,
+            "refresh_requests": 1244,
+            "replay_successor_table_lookups": 1224,
+            "terminal_rows": 8,
+            "weighted_nonterminal_replay_terms": 1224
+          }
+        }
+      },
+      "paired_median_ratios": {
+        "ambient_fresh_over_lazy": 11.649799695607298,
+        "component_fresh_over_lazy": 0.48060860017432094
+      },
+      "physical_observations_in_snapshot": 200000,
+      "probe_episode": 10001,
+      "repeats": 7,
+      "seed": 201,
+      "shared_input_array_bytes": 927264,
+      "snapshot_category_count_sha256": "4d0d91d240e09421063ae8a9f8d08bc4fde80b7fd1226cc91d6eea388d894176",
+      "snapshot_visit_count_sha256": "1445930f6a3d951e11e98ba02f1395e0ab9f429db2c3f62003e86f0dadc54de0",
+      "timing_orders": [
+        [
+          "ambient_fresh",
+          "lazy",
+          "component_fresh"
+        ],
+        [
+          "ambient_fresh",
+          "component_fresh",
+          "lazy"
+        ],
+        [
+          "ambient_fresh",
+          "component_fresh",
+          "lazy"
+        ],
+        [
+          "lazy",
+          "component_fresh",
+          "ambient_fresh"
+        ],
+        [
+          "component_fresh",
+          "ambient_fresh",
+          "lazy"
+        ],
+        [
+          "lazy",
+          "component_fresh",
+          "ambient_fresh"
+        ],
+        [
+          "component_fresh",
+          "ambient_fresh",
+          "lazy"
+        ]
+      ],
+      "timing_scope": "cold planner construction, Bellman planning, and H action queries",
+      "trajectory": {
+        "actions": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "disturbances": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "states": [
+          9293,
+          9797,
+          10301,
+          10805,
+          11309,
+          11309,
+          11309,
+          11309,
+          11309,
+          11309,
+          11309,
+          11309,
+          11309,
+          11309,
+          12317,
+          12317,
+          12600,
+          12600,
+          12600,
+          12600,
+          12600
+        ]
+      },
+      "uniforms": [
+        0.90432918025356,
+        0.5194872030905692,
+        0.13600123135649855,
+        0.8581903580065571,
+        0.25596422091136517,
+        0.18123316254475907,
+        0.14040558378501333,
+        0.45270053089897755,
+        0.4821499927950035,
+        0.23006277097792593,
+        0.1942908367679721,
+        0.8476184423476125,
+        0.2983971232849294,
+        0.9644939112848677,
+        0.22651486387557462,
+        0.7668610423564993,
+        0.21935933633254512,
+        0.36076779393672653,
+        0.6306464269344854,
+        0.8816175859410653
+      ],
+      "warmups": 1
+    }
+  ],
+  "started_utc": "2026-11-01T01:24:08.703534+00:00",
+  "training": [
+    {
+      "bonus_scale": 1.0,
+      "empirical_pool_update_seconds": 0.11698702536523342,
+      "physical_observations": 200000,
+      "seed": 201,
+      "snapshot_construction_seconds": 0.0703797503374517,
+      "training_seconds": 18.586599548405502
+    }
+  ]
+}

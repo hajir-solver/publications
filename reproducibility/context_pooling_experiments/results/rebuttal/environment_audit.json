@@ -1,0 +1,3952 @@
+{
+  "distinct_initial_states": 2006,
+  "initial_schedule_episodes": 10000,
+  "reference_outcomes": [
+    {
+      "expected_live_steps": 12.252643595692636,
+      "expected_squared_power": 5.382841460400519,
+      "failure_probability": 0.9765581763023015,
+      "mean_return": 6.197839967293531,
+      "policy": "oracle",
+      "tier": "E"
+    },
+    {
+      "expected_live_steps": 9.010502717951175,
+      "expected_squared_power": 2.2526256794877937,
+      "failure_probability": 1.0,
+      "mean_return": 4.971054902298606,
+      "policy": "constant_power_0.5",
+      "tier": "E"
+    },
+    {
+      "expected_live_steps": 7.9710544408613435,
+      "expected_squared_power": 0.49819090255383397,
+      "failure_probability": 1.0,
+      "mean_return": 4.92725159008161,
+      "policy": "constant_power_0.25",
+      "tier": "E"
+    },
+    {
+      "expected_live_steps": 14.045264824630648,
+      "expected_squared_power": 14.045264824630648,
+      "failure_probability": 0.7018076607297157,
+      "mean_return": 4.568779678384267,
+      "policy": "constant_power_1",
+      "tier": "E"
+    },
+    {
+      "expected_live_steps": 12.845777242953151,
+      "expected_squared_power": 7.118453498336617,
+      "failure_probability": 0.9926903949318853,
+      "mean_return": 5.986476051586937,
+      "policy": "oracle",
+      "tier": "L"
+    },
+    {
+      "expected_live_steps": 9.207184051684877,
+      "expected_squared_power": 2.301796012921219,
+      "failure_probability": 0.9999999999999999,
+      "mean_return": 5.058848027093413,
+      "policy": "constant_power_0.5",
+      "tier": "L"
+    },
+    {
+      "expected_live_steps": 8.2343592361995,
+      "expected_squared_power": 0.5146474522624688,
+      "failure_probability": 0.9999999999999999,
+      "mean_return": 5.079556954705005,
+      "policy": "constant_power_0.25",
+      "tier": "L"
+    },
+    {
+      "expected_live_steps": 15.803830151475449,
+      "expected_squared_power": 15.803830151475449,
+      "failure_probability": 0.6518808863793234,
+      "mean_return": 4.920335374106798,
+      "policy": "constant_power_1",
+      "tier": "L"
+    }
+  ],
+  "reward_scale": "Per-stage reward in [0,1]; episode return in [0,20]. Power excludes absorbing-state actions.",
+  "status": "completed",
+  "tier_l_tolerances": [
+    {
+      "contexts": [
+        {
+          "cell": [
+            0,
+            0
+          ],
+          "context": 0,
+          "failure_context": false,
+          "max_l1_diameter": 0.3175708908170223,
+          "physical_state_count": 143,
+          "reference_feature": [
+            0.25,
+            0.25
+          ],
+          "reference_law": [
+            0.6222317610432284,
+            0.2692593073514359,
+            0.10850893160533563
+          ],
+          "reference_max_l1_radius": 0.20190268262476324
+        },
+        {
+          "cell": [
+            0,
+            1
+          ],
+          "context": 1,
+          "failure_context": false,
+          "max_l1_diameter": 0.3376246639318612,
+          "physical_state_count": 157,
+          "reference_feature": [
+            0.25,
+            0.75
+          ],
+          "reference_law": [
+            0.47979676065351734,
+            0.3921506962002629,
+            0.12805254314621975
+          ],
+          "reference_max_l1_radius": 0.22198842032879873
+        },
+        {
+          "cell": [
+            1,
+            0
+          ],
+          "context": 2,
+          "failure_context": false,
+          "max_l1_diameter": 0.4032823626064761,
+          "physical_state_count": 143,
+          "reference_feature": [
+            0.75,
+            0.25
+          ],
+          "reference_law": [
+            0.5388785162737108,
+            0.2904955724957629,
+            0.17062591123052637
+          ],
+          "reference_max_l1_radius": 0.21130087138335557
+        },
+        {
+          "cell": [
+            1,
+            1
+          ],
+          "context": 3,
+          "failure_context": false,
+          "max_l1_diameter": 0.37600865569073716,
+          "physical_state_count": 157,
+          "reference_feature": [
+            0.75,
+            0.75
+          ],
+          "reference_law": [
+            0.4054204406061159,
+            0.40213766033451687,
+            0.19244189905936723
+          ],
+          "reference_max_l1_radius": 0.20129387382113836
+        },
+        {
+          "cell": null,
+          "context": 4,
+          "failure_context": true,
+          "max_l1_diameter": 0.0,
+          "physical_state_count": 1,
+          "reference_feature": null,
+          "reference_law": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "reference_max_l1_radius": 0.0
+        }
+      ],
+      "contexts_per_stage": 5,
+      "epsilon_original": 0.575,
+      "epsilon_tighter": 0.2875,
+      "max_reference_l1_radius": 0.22198842032879873,
+      "max_within_context_l1_diameter": 0.4032823626064761,
+      "pairwise_bound_verified": true,
+      "resolution": 2,
+      "tighter_reference_bound_verified": true
+    },
+    {
+      "contexts": [
+        {
+          "cell": [
+            0,
+            3
+          ],
+          "context": 0,
+          "failure_context": false,
+          "max_l1_diameter": 0.019250930589612122,
+          "physical_state_count": 3,
+          "reference_feature": [
+            0.0625,
+            0.4375
+          ],
+          "reference_law": [
+            0.5991118377486704,
+            0.3058960072411042,
+            0.09499215501022526
+          ],
+          "reference_max_l1_radius": 0.029411111970375173
+        },
+        {
+          "cell": [
+            0,
+            4
+          ],
+          "context": 1,
+          "failure_context": false,
+          "max_l1_diameter": 0.09026951977511151,
+          "physical_state_count": 12,
+          "reference_feature": [
+            0.0625,
+            0.5625
+          ],
+          "reference_law": [
+            0.5628588085453285,
+            0.3377621192901699,
+            0.09937907216450155
+          ],
+          "reference_max_l1_radius": 0.055864324545176355
+        },
+        {
+          "cell": [
+            0,
+            5
+          ],
+          "context": 2,
+          "failure_context": false,
+          "max_l1_diameter": 0.0896392536459215,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.0625,
+            0.6875
+          ],
+          "reference_law": [
+            0.5264705898677938,
+            0.36964335905913914,
+            0.10388605107306702
+          ],
+          "reference_max_l1_radius": 0.05081246646621709
+        },
+        {
+          "cell": [
+            0,
+            6
+          ],
+          "context": 3,
+          "failure_context": false,
+          "max_l1_diameter": 0.06884616670761748,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.0625,
+            0.8125
+          ],
+          "reference_law": [
+            0.490550804873821,
+            0.40094026352084333,
+            0.10850893160533563
+          ],
+          "reference_max_l1_radius": 0.04503002533817002
+        },
+        {
+          "cell": [
+            0,
+            7
+          ],
+          "context": 4,
+          "failure_context": false,
+          "max_l1_diameter": 0.0794311006664798,
+          "physical_state_count": 38,
+          "reference_feature": [
+            0.0625,
+            0.9375
+          ],
+          "reference_law": [
+            0.45567740949965174,
+            0.4310797171723161,
+            0.11324287332803212
+          ],
+          "reference_max_l1_radius": 0.04061160256080963
+        },
+        {
+          "cell": [
+            1,
+            1
+          ],
+          "context": 5,
+          "failure_context": false,
+          "max_l1_diameter": 0.03655221758639392,
+          "physical_state_count": 3,
+          "reference_feature": [
+            0.1875,
+            0.1875
+          ],
+          "reference_law": [
+            0.6494232436196655,
+            0.25119768421583294,
+            0.09937907216450155
+          ],
+          "reference_max_l1_radius": 0.04276145877360363
+        },
+        {
+          "cell": [
+            1,
+            2
+          ],
+          "context": 6,
+          "failure_context": false,
+          "max_l1_diameter": 0.050055196046879386,
+          "physical_state_count": 7,
+          "reference_feature": [
+            0.1875,
+            0.3125
+          ],
+          "reference_law": [
+            0.6148511439745146,
+            0.2812628049524184,
+            0.10388605107306702
+          ],
+          "reference_max_l1_radius": 0.029733617700049148
+        },
+        {
+          "cell": [
+            1,
+            3
+          ],
+          "context": 7,
+          "failure_context": false,
+          "max_l1_diameter": 0.07105227569708461,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.1875,
+            0.4375
+          ],
+          "reference_law": [
+            0.5792384771997762,
+            0.3122525911948882,
+            0.10850893160533563
+          ],
+          "reference_max_l1_radius": 0.03615194114205057
+        },
+        {
+          "cell": [
+            1,
+            4
+          ],
+          "context": 8,
+          "failure_context": false,
+          "max_l1_diameter": 0.09027907004163264,
+          "physical_state_count": 12,
+          "reference_feature": [
+            0.1875,
+            0.5625
+          ],
+          "reference_law": [
+            0.5431351332715004,
+            0.3436219934004674,
+            0.11324287332803212
+          ],
+          "reference_max_l1_radius": 0.05067059947682076
+        },
+        {
+          "cell": [
+            1,
+            5
+          ],
+          "context": 9,
+          "failure_context": false,
+          "max_l1_diameter": 0.08891643543941284,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.1875,
+            0.6875
+          ],
+          "reference_law": [
+            0.5071313082012473,
+            0.3747863348082816,
+            0.11808235699047112
+          ],
+          "reference_max_l1_radius": 0.045316843223995956
+        },
+        {
+          "cell": [
+            1,
+            6
+          ],
+          "context": 10,
+          "failure_context": false,
+          "max_l1_diameter": 0.06794006066360533,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.1875,
+            0.8125
+          ],
+          "reference_law": [
+            0.4718178494203896,
+            0.4051609567382327,
+            0.12302119384137765
+          ],
+          "reference_max_l1_radius": 0.03940912107382126
+        },
+        {
+          "cell": [
+            1,
+            7
+          ],
+          "context": 11,
+          "failure_context": false,
+          "max_l1_diameter": 0.06478642503922298,
+          "physical_state_count": 20,
+          "reference_feature": [
+            0.1875,
+            0.9375
+          ],
+          "reference_law": [
+            0.4377459921846906,
+            0.43420146466908965,
+            0.12805254314621975
+          ],
+          "reference_max_l1_radius": 0.03325171837381398
+        },
+        {
+          "cell": [
+            2,
+            0
+          ],
+          "context": 12,
+          "failure_context": false,
+          "max_l1_diameter": 0.06739889582586757,
+          "physical_state_count": 15,
+          "reference_feature": [
+            0.3125,
+            0.0625
+          ],
+          "reference_law": [
+            0.6626836090059486,
+            0.22880745938871594,
+            0.10850893160533563
+          ],
+          "reference_max_l1_radius": 0.03476451226681894
+        },
+        {
+          "cell": [
+            2,
+            1
+          ],
+          "context": 13,
+          "failure_context": false,
+          "max_l1_diameter": 0.08112356310476398,
+          "physical_state_count": 12,
+          "reference_feature": [
+            0.3125,
+            0.1875
+          ],
+          "reference_law": [
+            0.6292647028663819,
+            0.2574924238055859,
+            0.11324287332803212
+          ],
+          "reference_max_l1_radius": 0.04280802237628914
+        },
+        {
+          "cell": [
+            2,
+            2
+          ],
+          "context": 14,
+          "failure_context": false,
+          "max_l1_diameter": 0.08302915670719738,
+          "physical_state_count": 12,
+          "reference_feature": [
+            0.3125,
+            0.3125
+          ],
+          "reference_law": [
+            0.5945300333394774,
+            0.2873876096700515,
+            0.11808235699047112
+          ],
+          "reference_max_l1_radius": 0.0437997299037797
+        },
+        {
+          "cell": [
+            2,
+            3
+          ],
+          "context": 15,
+          "failure_context": false,
+          "max_l1_diameter": 0.06766489463060925,
+          "physical_state_count": 10,
+          "reference_feature": [
+            0.3125,
+            0.4375
+          ],
+          "reference_law": [
+            0.558977978678795,
+            0.31800082747982744,
+            0.12302119384137765
+          ],
+          "reference_max_l1_radius": 0.03484189626837611
+        },
+        {
+          "cell": [
+            2,
+            4
+          ],
+          "context": 16,
+          "failure_context": false,
+          "max_l1_diameter": 0.08318092728022443,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.3125,
+            0.5625
+          ],
+          "reference_law": [
+            0.5231684741122682,
+            0.34877898274151214,
+            0.12805254314621975
+          ],
+          "reference_max_l1_radius": 0.04902223977632168
+        },
+        {
+          "cell": [
+            2,
+            5
+          ],
+          "context": 17,
+          "failure_context": false,
+          "max_l1_diameter": 0.06621974529396595,
+          "physical_state_count": 10,
+          "reference_feature": [
+            0.3125,
+            0.6875
+          ],
+          "reference_law": [
+            0.48768737159391407,
+            0.37914369028256556,
+            0.13316893812352035
+          ],
+          "reference_max_l1_radius": 0.04343937849081107
+        },
+        {
+          "cell": [
+            2,
+            6
+          ],
+          "context": 18,
+          "failure_context": false,
+          "max_l1_diameter": 0.05469089611600217,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.3125,
+            0.8125
+          ],
+          "reference_law": [
+            0.4531065804575655,
+            0.40853109919233765,
+            0.1383623203500967
+          ],
+          "reference_max_l1_radius": 0.03740971067648513
+        },
+        {
+          "cell": [
+            3,
+            0
+          ],
+          "context": 19,
+          "failure_context": false,
+          "max_l1_diameter": 0.0831531220580197,
+          "physical_state_count": 36,
+          "reference_feature": [
+            0.4375,
+            0.0625
+          ],
+          "reference_law": [
+            0.6422365271638226,
+            0.23474227899479966,
+            0.12302119384137765
+          ],
+          "reference_max_l1_radius": 0.04765947132043889
+        },
+        {
+          "cell": [
+            3,
+            1
+          ],
+          "context": 20,
+          "failure_context": false,
+          "max_l1_diameter": 0.07334253925839056,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.4375,
+            0.1875
+          ],
+          "reference_law": [
+            0.6085909560398456,
+            0.26335650081393464,
+            0.12805254314621975
+          ],
+          "reference_max_l1_radius": 0.04098785288064688
+        },
+        {
+          "cell": [
+            3,
+            2
+          ],
+          "context": 21,
+          "failure_context": false,
+          "max_l1_diameter": 0.09297690975183792,
+          "physical_state_count": 12,
+          "reference_feature": [
+            0.4375,
+            0.3125
+          ],
+          "reference_law": [
+            0.5738389488815059,
+            0.2929921129949737,
+            0.13316893812352035
+          ],
+          "reference_max_l1_radius": 0.04680103828292734
+        },
+        {
+          "cell": [
+            3,
+            3
+          ],
+          "context": 22,
+          "failure_context": false,
+          "max_l1_diameter": 0.07678156702985522,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.4375,
+            0.4375
+          ],
+          "reference_law": [
+            0.5384955454356146,
+            0.32314213421428867,
+            0.1383623203500967
+          ],
+          "reference_max_l1_radius": 0.04235131562031966
+        },
+        {
+          "cell": [
+            3,
+            4
+          ],
+          "context": 23,
+          "failure_context": false,
+          "max_l1_diameter": 0.0377892180716356,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.4375,
+            0.5625
+          ],
+          "reference_law": [
+            0.5031243347713554,
+            0.3532515827256005,
+            0.14362408250304406
+          ],
+          "reference_max_l1_radius": 0.037204169387865915
+        },
+        {
+          "cell": [
+            4,
+            0
+          ],
+          "context": 24,
+          "failure_context": false,
+          "max_l1_diameter": 0.09445956487729251,
+          "physical_state_count": 36,
+          "reference_feature": [
+            0.5625,
+            0.0625
+          ],
+          "reference_law": [
+            0.6213130513056092,
+            0.24032462834429402,
+            0.1383623203500967
+          ],
+          "reference_max_l1_radius": 0.04802776355773394
+        },
+        {
+          "cell": [
+            4,
+            1
+          ],
+          "context": 25,
+          "failure_context": false,
+          "max_l1_diameter": 0.07637748330190924,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.5625,
+            0.1875
+          ],
+          "reference_law": [
+            0.587585667175192,
+            0.2687902503217639,
+            0.14362408250304406
+          ],
+          "reference_max_l1_radius": 0.04124507478515749
+        },
+        {
+          "cell": [
+            4,
+            2
+          ],
+          "context": 26,
+          "failure_context": false,
+          "max_l1_diameter": 0.07702376010200299,
+          "physical_state_count": 12,
+          "reference_feature": [
+            0.5625,
+            0.3125
+          ],
+          "reference_law": [
+            0.5529654201745698,
+            0.29808946070951076,
+            0.14894511911591934
+          ],
+          "reference_max_l1_radius": 0.03987813479331595
+        },
+        {
+          "cell": [
+            4,
+            3
+          ],
+          "context": 27,
+          "failure_context": false,
+          "max_l1_diameter": 0.07646253728413155,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.5625,
+            0.4375
+          ],
+          "reference_law": [
+            0.5179780807852492,
+            0.32770603438058826,
+            0.15431588483416245
+          ],
+          "reference_max_l1_radius": 0.04409639382695607
+        },
+        {
+          "cell": [
+            4,
+            4
+          ],
+          "context": 28,
+          "failure_context": false,
+          "max_l1_diameter": 0.07523713729067907,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.5625,
+            0.5625
+          ],
+          "reference_law": [
+            0.48318459578972106,
+            0.3570889447432566,
+            0.15972645946702238
+          ],
+          "reference_max_l1_radius": 0.04576556345392804
+        },
+        {
+          "cell": [
+            5,
+            0
+          ],
+          "context": 29,
+          "failure_context": false,
+          "max_l1_diameter": 0.08561458931235366,
+          "physical_state_count": 15,
+          "reference_feature": [
+            0.6875,
+            0.0625
+          ],
+          "reference_law": [
+            0.6001182820439942,
+            0.24556583312184332,
+            0.15431588483416245
+          ],
+          "reference_max_l1_radius": 0.04484928493974255
+        },
+        {
+          "cell": [
+            5,
+            1
+          ],
+          "context": 30,
+          "failure_context": false,
+          "max_l1_diameter": 0.08565664345221516,
+          "physical_state_count": 12,
+          "reference_feature": [
+            0.6875,
+            0.1875
+          ],
+          "reference_law": [
+            0.5664563579458339,
+            0.27381718258714366,
+            0.15972645946702238
+          ],
+          "reference_max_l1_radius": 0.04571018275870878
+        },
+        {
+          "cell": [
+            5,
+            2
+          ],
+          "context": 31,
+          "failure_context": false,
+          "max_l1_diameter": 0.08579661121648696,
+          "physical_state_count": 12,
+          "reference_feature": [
+            0.6875,
+            0.3125
+          ],
+          "reference_law": [
+            0.5321148841817722,
+            0.3027184968611632,
+            0.16516661895706453
+          ],
+          "reference_max_l1_radius": 0.050151874135990204
+        },
+        {
+          "cell": [
+            5,
+            3
+          ],
+          "context": 32,
+          "failure_context": false,
+          "max_l1_diameter": 0.06724379459819696,
+          "physical_state_count": 10,
+          "reference_feature": [
+            0.6875,
+            0.4375
+          ],
+          "reference_law": [
+            0.49762445326168414,
+            0.33174963550778946,
+            0.17062591123052637
+          ],
+          "reference_max_l1_radius": 0.0365062528594193
+        },
+        {
+          "cell": [
+            5,
+            4
+          ],
+          "context": 33,
+          "failure_context": false,
+          "max_l1_diameter": 0.08277160845397352,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.6875,
+            0.5625
+          ],
+          "reference_law": [
+            0.4635374735854396,
+            0.36036879065587435,
+            0.17609373575868603
+          ],
+          "reference_max_l1_radius": 0.04370586525363668
+        },
+        {
+          "cell": [
+            5,
+            5
+          ],
+          "context": 34,
+          "failure_context": false,
+          "max_l1_diameter": 0.0792826440481019,
+          "physical_state_count": 10,
+          "reference_feature": [
+            0.6875,
+            0.6875
+          ],
+          "reference_law": [
+            0.4303906604270729,
+            0.38804991401543976,
+            0.1815594255574873
+          ],
+          "reference_max_l1_radius": 0.04153401697760989
+        },
+        {
+          "cell": [
+            5,
+            6
+          ],
+          "context": 35,
+          "failure_context": false,
+          "max_l1_diameter": 0.06395562173737435,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.6875,
+            0.8125
+          ],
+          "reference_law": [
+            0.39866912480232314,
+            0.4143185449134203,
+            0.1870123302842566
+          ],
+          "reference_max_l1_radius": 0.04308971727181854
+        },
+        {
+          "cell": [
+            6,
+            1
+          ],
+          "context": 36,
+          "failure_context": false,
+          "max_l1_diameter": 0.03622079112124815,
+          "physical_state_count": 3,
+          "reference_feature": [
+            0.8125,
+            0.1875
+          ],
+          "reference_law": [
+            0.5454228920057951,
+            0.2784833722355188,
+            0.17609373575868603
+          ],
+          "reference_max_l1_radius": 0.025437653463569937
+        },
+        {
+          "cell": [
+            6,
+            2
+          ],
+          "context": 37,
+          "failure_context": false,
+          "max_l1_diameter": 0.07791980030693818,
+          "physical_state_count": 7,
+          "reference_feature": [
+            0.8125,
+            0.3125
+          ],
+          "reference_law": [
+            0.511498758643114,
+            0.3069418157993988,
+            0.1815594255574873
+          ],
+          "reference_max_l1_radius": 0.051138695137210366
+        },
+        {
+          "cell": [
+            6,
+            3
+          ],
+          "context": 38,
+          "failure_context": false,
+          "max_l1_diameter": 0.07672131490675077,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.8125,
+            0.4375
+          ],
+          "reference_law": [
+            0.4776335627215974,
+            0.335354106994146,
+            0.1870123302842566
+          ],
+          "reference_max_l1_radius": 0.039952941341392656
+        },
+        {
+          "cell": [
+            6,
+            4
+          ],
+          "context": 39,
+          "failure_context": false,
+          "max_l1_diameter": 0.074100385275678,
+          "physical_state_count": 12,
+          "reference_feature": [
+            0.8125,
+            0.5625
+          ],
+          "reference_law": [
+            0.44436595098160464,
+            0.36319214995902804,
+            0.19244189905936723
+          ],
+          "reference_max_l1_radius": 0.03964319458460386
+        },
+        {
+          "cell": [
+            6,
+            5
+          ],
+          "context": 40,
+          "failure_context": false,
+          "max_l1_diameter": 0.07043046814755477,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.8125,
+            0.6875
+          ],
+          "reference_law": [
+            0.4122066795699716,
+            0.3899555587815434,
+            0.19783776164848496
+          ],
+          "reference_max_l1_radius": 0.0416901255357405
+        },
+        {
+          "cell": [
+            6,
+            6
+          ],
+          "context": 41,
+          "failure_context": false,
+          "max_l1_diameter": 0.06891109548706012,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.8125,
+            0.8125
+          ],
+          "reference_law": [
+            0.3816052368089521,
+            0.41520495650381706,
+            0.20318980668723086
+          ],
+          "reference_max_l1_radius": 0.04283619895815169
+        },
+        {
+          "cell": [
+            6,
+            7
+          ],
+          "context": 42,
+          "failure_context": false,
+          "max_l1_diameter": 0.07340173432075214,
+          "physical_state_count": 20,
+          "reference_feature": [
+            0.8125,
+            0.9375
+          ],
+          "reference_law": [
+            0.3529243328972075,
+            0.438587411390046,
+            0.2084882557127465
+          ],
+          "reference_max_l1_radius": 0.04045173274611458
+        },
+        {
+          "cell": [
+            7,
+            3
+          ],
+          "context": 43,
+          "failure_context": false,
+          "max_l1_diameter": 0.03586078511478269,
+          "physical_state_count": 3,
+          "reference_feature": [
+            0.9375,
+            0.4375
+          ],
+          "reference_law": [
+            0.45819175852277094,
+            0.3386184347899982,
+            0.20318980668723086
+          ],
+          "reference_max_l1_radius": 0.030607975721240938
+        },
+        {
+          "cell": [
+            7,
+            4
+          ],
+          "context": 44,
+          "failure_context": false,
+          "max_l1_diameter": 0.07164308155426977,
+          "physical_state_count": 12,
+          "reference_feature": [
+            0.9375,
+            0.5625
+          ],
+          "reference_law": [
+            0.42583625323443236,
+            0.3656754910528211,
+            0.2084882557127465
+          ],
+          "reference_max_l1_radius": 0.03660541100314213
+        },
+        {
+          "cell": [
+            7,
+            5
+          ],
+          "context": 45,
+          "failure_context": false,
+          "max_l1_diameter": 0.06772218498692537,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.9375,
+            0.6875
+          ],
+          "reference_law": [
+            0.39473626812378937,
+            0.3915399999939829,
+            0.2137237318822277
+          ],
+          "reference_max_l1_radius": 0.038440399066671876
+        },
+        {
+          "cell": [
+            7,
+            6
+          ],
+          "context": 46,
+          "failure_context": false,
+          "max_l1_diameter": 0.06304494430713553,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.9375,
+            0.8125
+          ],
+          "reference_law": [
+            0.3653041790021457,
+            0.41580849859566144,
+            0.21888732240219289
+          ],
+          "reference_max_l1_radius": 0.03943446391475014
+        },
+        {
+          "cell": [
+            7,
+            7
+          ],
+          "context": 47,
+          "failure_context": false,
+          "max_l1_diameter": 0.07247237921381902,
+          "physical_state_count": 38,
+          "reference_feature": [
+            0.9375,
+            0.9375
+          ],
+          "reference_law": [
+            0.33786143991401413,
+            0.43816792622777895,
+            0.22397063385820692
+          ],
+          "reference_max_l1_radius": 0.039596780485395305
+        },
+        {
+          "cell": null,
+          "context": 48,
+          "failure_context": true,
+          "max_l1_diameter": 0.0,
+          "physical_state_count": 1,
+          "reference_feature": null,
+          "reference_law": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "reference_max_l1_radius": 0.0
+        }
+      ],
+      "contexts_per_stage": 49,
+      "epsilon_original": 0.14375,
+      "epsilon_tighter": 0.071875,
+      "max_reference_l1_radius": 0.055864324545176355,
+      "max_within_context_l1_diameter": 0.09445956487729251,
+      "pairwise_bound_verified": true,
+      "resolution": 8,
+      "tighter_reference_bound_verified": true
+    },
+    {
+      "contexts": [
+        {
+          "cell": [
+            0,
+            6
+          ],
+          "context": 0,
+          "failure_context": false,
+          "max_l1_diameter": 0.0,
+          "physical_state_count": 1,
+          "reference_feature": [
+            0.03571428571428571,
+            0.4642857142857143
+          ],
+          "reference_law": [
+            0.5955805415781001,
+            0.31126976975622395,
+            0.09314968866567584
+          ],
+          "reference_max_l1_radius": 0.014515133665497282
+        },
+        {
+          "cell": [
+            0,
+            7
+          ],
+          "context": 1,
+          "failure_context": false,
+          "max_l1_diameter": 0.043703397658476764,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.03571428571428571,
+            0.5357142857142857
+          ],
+          "reference_law": [
+            0.5748472162710545,
+            0.3295414163377183,
+            0.09561136739122722
+          ],
+          "reference_max_l1_radius": 0.031887509093724425
+        },
+        {
+          "cell": [
+            0,
+            8
+          ],
+          "context": 2,
+          "failure_context": false,
+          "max_l1_diameter": 0.024265456707186536,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.03571428571428571,
+            0.6071428571428571
+          ],
+          "reference_law": [
+            0.5540106706318437,
+            0.34787607829699296,
+            0.09811325107116325
+          ],
+          "reference_max_l1_radius": 0.015227916343476422
+        },
+        {
+          "cell": [
+            0,
+            9
+          ],
+          "context": 3,
+          "failure_context": false,
+          "max_l1_diameter": 0.024124889933433827,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.03571428571428571,
+            0.6785714285714286
+          ],
+          "reference_law": [
+            0.5331839686518429,
+            0.36616133291169617,
+            0.1006546984364609
+          ],
+          "reference_max_l1_radius": 0.01790299277473098
+        },
+        {
+          "cell": [
+            0,
+            10
+          ],
+          "context": 4,
+          "failure_context": false,
+          "max_l1_diameter": 0.043038605335713506,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.03571428571428571,
+            0.75
+          ],
+          "reference_law": [
+            0.5124806306765001,
+            0.3842843727826788,
+            0.10323499654082115
+          ],
+          "reference_max_l1_radius": 0.022562927144935088
+        },
+        {
+          "cell": [
+            0,
+            11
+          ],
+          "context": 5,
+          "failure_context": false,
+          "max_l1_diameter": 0.04243100145423935,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.03571428571428571,
+            0.8214285714285714
+          ],
+          "reference_law": [
+            0.49201205641289303,
+            0.4021345833982645,
+            0.10585336018884242
+          ],
+          "reference_max_l1_radius": 0.02290682593399017
+        },
+        {
+          "cell": [
+            0,
+            12
+          ],
+          "context": 6,
+          "failure_context": false,
+          "max_l1_diameter": 0.041651667034486015,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.03571428571428571,
+            0.8928571428571429
+          ],
+          "reference_law": [
+            0.4718850330949808,
+            0.41960603529968354,
+            0.10850893160533563
+          ],
+          "reference_max_l1_radius": 0.02516102985502794
+        },
+        {
+          "cell": [
+            0,
+            13
+          ],
+          "context": 7,
+          "failure_context": false,
+          "max_l1_diameter": 0.04868110242318151,
+          "physical_state_count": 23,
+          "reference_feature": [
+            0.03571428571428571,
+            0.9642857142857143
+          ],
+          "reference_law": [
+            0.4521994465928089,
+            0.43659977304943387,
+            0.11120078035775723
+          ],
+          "reference_max_l1_radius": 0.027207795734147014
+        },
+        {
+          "cell": [
+            1,
+            5
+          ],
+          "context": 8,
+          "failure_context": false,
+          "max_l1_diameter": 0.019047059582406586,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.10714285714285714,
+            0.39285714285714285
+          ],
+          "reference_law": [
+            0.6048764125624855,
+            0.2970103363663512,
+            0.09811325107116325
+          ],
+          "reference_max_l1_radius": 0.015123929583368084
+        },
+        {
+          "cell": [
+            1,
+            6
+          ],
+          "context": 9,
+          "failure_context": false,
+          "max_l1_diameter": 0.0318239886592066,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.10714285714285714,
+            0.4642857142857143
+          ],
+          "reference_law": [
+            0.5843416960895664,
+            0.3150036054739726,
+            0.1006546984364609
+          ],
+          "reference_max_l1_radius": 0.019380101937444924
+        },
+        {
+          "cell": [
+            1,
+            7
+          ],
+          "context": 10,
+          "failure_context": false,
+          "max_l1_diameter": 0.03188667274159701,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.10714285714285714,
+            0.5357142857142857
+          ],
+          "reference_law": [
+            0.5636373734745144,
+            0.33312762998466444,
+            0.10323499654082115
+          ],
+          "reference_max_l1_radius": 0.02221467616220761
+        },
+        {
+          "cell": [
+            1,
+            8
+          ],
+          "context": 11,
+          "failure_context": false,
+          "max_l1_diameter": 0.05113705612626718,
+          "physical_state_count": 6,
+          "reference_feature": [
+            0.10714285714285714,
+            0.6071428571428571
+          ],
+          "reference_law": [
+            0.5428740668212322,
+            0.3512725729899254,
+            0.10585336018884242
+          ],
+          "reference_max_l1_radius": 0.02616867401597381
+        },
+        {
+          "cell": [
+            1,
+            9
+          ],
+          "context": 12,
+          "failure_context": false,
+          "max_l1_diameter": 0.031465511789021225,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.10714285714285714,
+            0.6785714285714286
+          ],
+          "reference_law": [
+            0.5221644663744837,
+            0.36932660202018075,
+            0.10850893160533563
+          ],
+          "reference_max_l1_radius": 0.023210469046786003
+        },
+        {
+          "cell": [
+            1,
+            10
+          ],
+          "context": 13,
+          "failure_context": false,
+          "max_l1_diameter": 0.03106957264128274,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.10714285714285714,
+            0.75
+          ],
+          "reference_law": [
+            0.5016207850328096,
+            0.38717843460943313,
+            0.11120078035775723
+          ],
+          "reference_max_l1_radius": 0.020196750151018725
+        },
+        {
+          "cell": [
+            1,
+            11
+          ],
+          "context": 14,
+          "failure_context": false,
+          "max_l1_diameter": 0.030550901333673802,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.10714285714285714,
+            0.8214285714285714
+          ],
+          "reference_law": [
+            0.481352218004815,
+            0.4047198784526143,
+            0.1139279035425706
+          ],
+          "reference_max_l1_radius": 0.01717244571056531
+        },
+        {
+          "cell": [
+            1,
+            12
+          ],
+          "context": 15,
+          "failure_context": false,
+          "max_l1_diameter": 0.029917494786671772,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.10714285714285714,
+            0.8928571428571429
+          ],
+          "reference_law": [
+            0.46146252956189837,
+            0.421848244193076,
+            0.11668922624502565
+          ],
+          "reference_max_l1_radius": 0.01573613840607023
+        },
+        {
+          "cell": [
+            1,
+            13
+          ],
+          "context": 16,
+          "failure_context": false,
+          "max_l1_diameter": 0.043432042235865775,
+          "physical_state_count": 18,
+          "reference_feature": [
+            0.10714285714285714,
+            0.9642857142857143
+          ],
+          "reference_law": [
+            0.4420478792901677,
+            0.43846851842946105,
+            0.11948360228037122
+          ],
+          "reference_max_l1_radius": 0.025517447932783224
+        },
+        {
+          "cell": [
+            2,
+            3
+          ],
+          "context": 17,
+          "failure_context": false,
+          "max_l1_diameter": 0.0,
+          "physical_state_count": 1,
+          "reference_feature": [
+            0.17857142857142858,
+            0.25
+          ],
+          "reference_law": [
+            0.6337253858474353,
+            0.2656199157161037,
+            0.1006546984364609
+          ],
+          "reference_max_l1_radius": 0.017426905399011317
+        },
+        {
+          "cell": [
+            2,
+            4
+          ],
+          "context": 18,
+          "failure_context": false,
+          "max_l1_diameter": 0.01884770276988018,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.17857142857142858,
+            0.32142857142857145
+          ],
+          "reference_law": [
+            0.6137692750894467,
+            0.28299572836973214,
+            0.10323499654082115
+          ],
+          "reference_max_l1_radius": 0.015060726619396642
+        },
+        {
+          "cell": [
+            2,
+            5
+          ],
+          "context": 19,
+          "failure_context": false,
+          "max_l1_diameter": 0.01908537757000782,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.17857142857142858,
+            0.39285714285714285
+          ],
+          "reference_law": [
+            0.5934790068810782,
+            0.3006676329300793,
+            0.10585336018884242
+          ],
+          "reference_max_l1_radius": 0.012542510270236326
+        },
+        {
+          "cell": [
+            2,
+            6
+          ],
+          "context": 20,
+          "failure_context": false,
+          "max_l1_diameter": 0.01923756519354168,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.17857142857142858,
+            0.4642857142857143
+          ],
+          "reference_law": [
+            0.5729558699924618,
+            0.3185351984022027,
+            0.10850893160533563
+          ],
+          "reference_max_l1_radius": 0.009906218386516716
+        },
+        {
+          "cell": [
+            2,
+            7
+          ],
+          "context": 21,
+          "failure_context": false,
+          "max_l1_diameter": 0.019300725980440123,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.17857142857142858,
+            0.5357142857142857
+          ],
+          "reference_law": [
+            0.5523070305041639,
+            0.3364921891380789,
+            0.11120078035775723
+          ],
+          "reference_max_l1_radius": 0.012111030223346933
+        },
+        {
+          "cell": [
+            2,
+            8
+          ],
+          "context": 22,
+          "failure_context": false,
+          "max_l1_diameter": 0.019273014899367405,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.17857142857142858,
+            0.6071428571428571
+          ],
+          "reference_law": [
+            0.5316432578744577,
+            0.3544288385829717,
+            0.1139279035425706
+          ],
+          "reference_max_l1_radius": 0.014839573890328195
+        },
+        {
+          "cell": [
+            2,
+            9
+          ],
+          "context": 23,
+          "failure_context": false,
+          "max_l1_diameter": 0.019154370537251483,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.17857142857142858,
+            0.6785714285714286
+          ],
+          "reference_law": [
+            0.5110764627087594,
+            0.37223431104621507,
+            0.11668922624502565
+          ],
+          "reference_max_l1_radius": 0.01747515670856445
+        },
+        {
+          "cell": [
+            2,
+            10
+          ],
+          "context": 24,
+          "failure_context": false,
+          "max_l1_diameter": 0.037756712737753315,
+          "physical_state_count": 3,
+          "reference_feature": [
+            0.17857142857142858,
+            0.75
+          ],
+          "reference_law": [
+            0.4907171611491285,
+            0.3897992365705002,
+            0.11948360228037122
+          ],
+          "reference_max_l1_radius": 0.01997796714747195
+        },
+        {
+          "cell": [
+            2,
+            11
+          ],
+          "context": 25,
+          "failure_context": false,
+          "max_l1_diameter": 0.018475572962383155,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.17857142857142858,
+            0.8214285714285714
+          ],
+          "reference_law": [
+            0.4706719876445703,
+            0.40701819713253184,
+            0.12230981522289788
+          ],
+          "reference_max_l1_radius": 0.014816940388730104
+        },
+        {
+          "cell": [
+            2,
+            12
+          ],
+          "context": 26,
+          "failure_context": false,
+          "max_l1_diameter": 0.01806340727774662,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.17857142857142858,
+            0.8928571428571429
+          ],
+          "reference_law": [
+            0.45104137476748374,
+            0.4237920455050607,
+            0.1251665797274555
+          ],
+          "reference_max_l1_radius": 0.011897889697928127
+        },
+        {
+          "cell": [
+            2,
+            13
+          ],
+          "context": 27,
+          "failure_context": false,
+          "max_l1_diameter": 0.025912769179106898,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.17857142857142858,
+            0.9642857142857143
+          ],
+          "reference_law": [
+            0.431917506022878,
+            0.4400299508309023,
+            0.12805254314621975
+          ],
+          "reference_max_l1_radius": 0.017393339902156524
+        },
+        {
+          "cell": [
+            3,
+            1
+          ],
+          "context": 28,
+          "failure_context": false,
+          "max_l1_diameter": 0.035249629294279855,
+          "physical_state_count": 3,
+          "reference_feature": [
+            0.25,
+            0.10714285714285714
+          ],
+          "reference_law": [
+            0.6609857218476367,
+            0.23577928161154213,
+            0.10323499654082115
+          ],
+          "reference_max_l1_radius": 0.020634015586220397
+        },
+        {
+          "cell": [
+            3,
+            2
+          ],
+          "context": 29,
+          "failure_context": false,
+          "max_l1_diameter": 0.027443177117806056,
+          "physical_state_count": 3,
+          "reference_feature": [
+            0.25,
+            0.17857142857142858
+          ],
+          "reference_law": [
+            0.6418461937756959,
+            0.25230044603546176,
+            0.10585336018884242
+          ],
+          "reference_max_l1_radius": 0.018498318617076404
+        },
+        {
+          "cell": [
+            3,
+            3
+          ],
+          "context": 30,
+          "failure_context": false,
+          "max_l1_diameter": 0.046169724330684184,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.25,
+            0.25
+          ],
+          "reference_law": [
+            0.6222317610432284,
+            0.2692593073514359,
+            0.10850893160533563
+          ],
+          "reference_max_l1_radius": 0.02999569572659974
+        },
+        {
+          "cell": [
+            3,
+            4
+          ],
+          "context": 31,
+          "failure_context": false,
+          "max_l1_diameter": 0.028049723548231972,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.25,
+            0.32142857142857145
+          ],
+          "reference_law": [
+            0.6022292395097845,
+            0.28656998013245827,
+            0.11120078035775723
+          ],
+          "reference_max_l1_radius": 0.014362109411812887
+        },
+        {
+          "cell": [
+            3,
+            5
+          ],
+          "context": 32,
+          "failure_context": false,
+          "max_l1_diameter": 0.02819925419395551,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.25,
+            0.39285714285714285
+          ],
+          "reference_law": [
+            0.5819342977441,
+            0.3041377987133293,
+            0.1139279035425706
+          ],
+          "reference_max_l1_radius": 0.017128512331721385
+        },
+        {
+          "cell": [
+            3,
+            6
+          ],
+          "context": 33,
+          "failure_context": false,
+          "max_l1_diameter": 0.028239366666539242,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.25,
+            0.4642857142857143
+          ],
+          "reference_law": [
+            0.5614497143010118,
+            0.3218610594539625,
+            0.11668922624502565
+          ],
+          "reference_max_l1_radius": 0.019879936160448003
+        },
+        {
+          "cell": [
+            3,
+            7
+          ],
+          "context": 34,
+          "failure_context": false,
+          "max_l1_diameter": 0.02816724976595314,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.25,
+            0.5357142857142857
+          ],
+          "reference_law": [
+            0.5408832989090494,
+            0.33963309881057935,
+            0.11948360228037122
+          ],
+          "reference_max_l1_radius": 0.02257430281134873
+        },
+        {
+          "cell": [
+            3,
+            8
+          ],
+          "context": 35,
+          "failure_context": false,
+          "max_l1_diameter": 0.04704669018944549,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.25,
+            0.6071428571428571
+          ],
+          "reference_law": [
+            0.5203455615464316,
+            0.3573446232306705,
+            0.12230981522289788
+          ],
+          "reference_max_l1_radius": 0.02516968877522148
+        },
+        {
+          "cell": [
+            3,
+            9
+          ],
+          "context": 36,
+          "failure_context": false,
+          "max_l1_diameter": 0.04655819675034023,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.25,
+            0.6785714285714286
+          ],
+          "reference_law": [
+            0.4999472339227628,
+            0.3748861863497817,
+            0.1251665797274555
+          ],
+          "reference_max_l1_radius": 0.027625820681957625
+        },
+        {
+          "cell": [
+            3,
+            10
+          ],
+          "context": 37,
+          "failure_context": false,
+          "max_l1_diameter": 0.04587616834304782,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.25,
+            0.75
+          ],
+          "reference_law": [
+            0.47979676065351734,
+            0.3921506962002629,
+            0.12805254314621975
+          ],
+          "reference_max_l1_radius": 0.0299055186276294
+        },
+        {
+          "cell": [
+            3,
+            11
+          ],
+          "context": 38,
+          "failure_context": false,
+          "max_l1_diameter": 0.02648492448191836,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.25,
+            0.8214285714285714
+          ],
+          "reference_law": [
+            0.4599978807973613,
+            0.4090358317611371,
+            0.13096628744150154
+          ],
+          "reference_max_l1_radius": 0.013449978603616297
+        },
+        {
+          "cell": [
+            3,
+            12
+          ],
+          "context": 39,
+          "failure_context": false,
+          "max_l1_diameter": 0.01791483637976224,
+          "physical_state_count": 3,
+          "reference_feature": [
+            0.25,
+            0.8928571428571429
+          ],
+          "reference_law": [
+            0.44064741393350504,
+            0.4254462546731648,
+            0.13390633139333008
+          ],
+          "reference_max_l1_radius": 0.015672970335628783
+        },
+        {
+          "cell": [
+            3,
+            13
+          ],
+          "context": 40,
+          "failure_context": false,
+          "max_l1_diameter": 0.017420128442809685,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.25,
+            0.9642857142857143
+          ],
+          "reference_law": [
+            0.4218333493196414,
+            0.441295517581953,
+            0.1368711330984056
+          ],
+          "reference_max_l1_radius": 0.017710707507499118
+        },
+        {
+          "cell": [
+            4,
+            0
+          ],
+          "context": 41,
+          "failure_context": false,
+          "max_l1_diameter": 0.049782981923324296,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.32142857142857145,
+            0.03571428571428571
+          ],
+          "reference_law": [
+            0.6681977775848452,
+            0.22329329080981905,
+            0.10850893160533566
+          ],
+          "reference_max_l1_radius": 0.026046806814298856
+        },
+        {
+          "cell": [
+            4,
+            1
+          ],
+          "context": 42,
+          "failure_context": false,
+          "max_l1_diameter": 0.03371668647461015,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.32142857142857145,
+            0.10714285714285714
+          ],
+          "reference_law": [
+            0.6494774305045614,
+            0.23932178913768135,
+            0.11120078035775723
+          ],
+          "reference_max_l1_radius": 0.024059709755610642
+        },
+        {
+          "cell": [
+            4,
+            2
+          ],
+          "context": 43,
+          "failure_context": false,
+          "max_l1_diameter": 0.03425306912246087,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.32142857142857145,
+            0.17857142857142858
+          ],
+          "reference_law": [
+            0.6302402181212308,
+            0.2558318783361985,
+            0.1139279035425706
+          ],
+          "reference_max_l1_radius": 0.021861955369501654
+        },
+        {
+          "cell": [
+            4,
+            3
+          ],
+          "context": 44,
+          "failure_context": false,
+          "max_l1_diameter": 0.03467205216846689,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.32142857142857145,
+            0.25
+          ],
+          "reference_law": [
+            0.6105658698203824,
+            0.27274490393459194,
+            0.11668922624502565
+          ],
+          "reference_max_l1_radius": 0.01947562998884414
+        },
+        {
+          "cell": [
+            4,
+            4
+          ],
+          "context": 45,
+          "failure_context": false,
+          "max_l1_diameter": 0.03496391719717286,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.32142857142857145,
+            0.32142857142857145
+          ],
+          "reference_law": [
+            0.5905437689240479,
+            0.2899726287955809,
+            0.11948360228037122
+          ],
+          "reference_max_l1_radius": 0.018035415595546778
+        },
+        {
+          "cell": [
+            4,
+            5
+          ],
+          "context": 46,
+          "failure_context": false,
+          "max_l1_diameter": 0.03512090428813572,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.32142857142857145,
+            0.39285714285714285
+          ],
+          "reference_law": [
+            0.5702714745072611,
+            0.307418710269841,
+            0.12230981522289788
+          ],
+          "reference_max_l1_radius": 0.020867515374892343
+        },
+        {
+          "cell": [
+            4,
+            6
+          ],
+          "context": 47,
+          "failure_context": false,
+          "max_l1_diameter": 0.038223085440934626,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.32142857142857145,
+            0.4642857142857143
+          ],
+          "reference_law": [
+            0.5498528704042905,
+            0.324980549868254,
+            0.1251665797274555
+          ],
+          "reference_max_l1_radius": 0.023650303627710298
+        },
+        {
+          "cell": [
+            4,
+            7
+          ],
+          "context": 48,
+          "failure_context": false,
+          "max_l1_diameter": 0.038042369960715305,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.32142857142857145,
+            0.5357142857142857
+          ],
+          "reference_law": [
+            0.5293960083064395,
+            0.3425514485473408,
+            0.12805254314621975
+          ],
+          "reference_max_l1_radius": 0.027672082452261743
+        },
+        {
+          "cell": [
+            4,
+            8
+          ],
+          "context": 49,
+          "failure_context": false,
+          "max_l1_diameter": 0.03455276666392923,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.32142857142857145,
+            0.6071428571428571
+          ],
+          "reference_law": [
+            0.5090107359086365,
+            0.3600229766498619,
+            0.13096628744150154
+          ],
+          "reference_max_l1_radius": 0.024702478342544437
+        },
+        {
+          "cell": [
+            4,
+            9
+          ],
+          "context": 50,
+          "failure_context": false,
+          "max_l1_diameter": 0.018773524251615742,
+          "physical_state_count": 3,
+          "reference_feature": [
+            0.32142857142857145,
+            0.6785714285714286
+          ],
+          "reference_law": [
+            0.4888062189493121,
+            0.37728744965735783,
+            0.13390633139333008
+          ],
+          "reference_max_l1_radius": 0.0123947628715258
+        },
+        {
+          "cell": [
+            4,
+            10
+          ],
+          "context": 51,
+          "failure_context": false,
+          "max_l1_diameter": 0.018484470102595296,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.32142857142857145,
+            0.75
+          ],
+          "reference_law": [
+            0.46888847551811613,
+            0.3942403913834782,
+            0.1368711330984056
+          ],
+          "reference_max_l1_radius": 0.014817425348440966
+        },
+        {
+          "cell": [
+            5,
+            0
+          ],
+          "context": 52,
+          "failure_context": false,
+          "max_l1_diameter": 0.02920504024059034,
+          "physical_state_count": 9,
+          "reference_feature": [
+            0.39285714285714285,
+            0.03571428571428571
+          ],
+          "reference_law": [
+            0.6566028445802056,
+            0.22670792917476879,
+            0.11668922624502565
+          ],
+          "reference_max_l1_radius": 0.01892683648767307
+        },
+        {
+          "cell": [
+            5,
+            1
+          ],
+          "context": 53,
+          "failure_context": false,
+          "max_l1_diameter": 0.017802211530342893,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.39285714285714285,
+            0.10714285714285714
+          ],
+          "reference_law": [
+            0.637774957980912,
+            0.24274143973871684,
+            0.11948360228037122
+          ],
+          "reference_max_l1_radius": 0.009793610769108882
+        },
+        {
+          "cell": [
+            5,
+            2
+          ],
+          "context": 54,
+          "failure_context": false,
+          "max_l1_diameter": 0.018190516610471233,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.39285714285714285,
+            0.17857142857142858
+          ],
+          "reference_law": [
+            0.6184660664100652,
+            0.2592241183670369,
+            0.12230981522289788
+          ],
+          "reference_max_l1_radius": 0.012604465637304482
+        },
+        {
+          "cell": [
+            5,
+            3
+          ],
+          "context": 55,
+          "failure_context": false,
+          "max_l1_diameter": 0.01850843997884971,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.39285714285714285,
+            0.25
+          ],
+          "reference_law": [
+            0.5987587295595697,
+            0.2760746907129749,
+            0.1251665797274555
+          ],
+          "reference_max_l1_radius": 0.015469916905649667
+        },
+        {
+          "cell": [
+            5,
+            4
+          ],
+          "context": 56,
+          "failure_context": false,
+          "max_l1_diameter": 0.03758906972690382,
+          "physical_state_count": 3,
+          "reference_feature": [
+            0.39285714285714285,
+            0.32142857142857145
+          ],
+          "reference_law": [
+            0.5787445679551565,
+            0.2932028888986238,
+            0.12805254314621975
+          ],
+          "reference_max_l1_radius": 0.019238213387069714
+        },
+        {
+          "cell": [
+            5,
+            5
+          ],
+          "context": 57,
+          "failure_context": false,
+          "max_l1_diameter": 0.018955986931483565,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.39285714285714285,
+            0.39285714285714285
+          ],
+          "reference_law": [
+            0.5585226644259598,
+            0.31051104813253877,
+            0.13096628744150154
+          ],
+          "reference_max_l1_radius": 0.016658909291854124
+        },
+        {
+          "cell": [
+            5,
+            6
+          ],
+          "context": 58,
+          "failure_context": false,
+          "max_l1_diameter": 0.018985245465848594,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.39285714285714285,
+            0.4642857142857143
+          ],
+          "reference_law": [
+            0.5381976172741818,
+            0.3278960513324881,
+            0.13390633139333008
+          ],
+          "reference_max_l1_radius": 0.013975697669871612
+        },
+        {
+          "cell": [
+            5,
+            7
+          ],
+          "context": 59,
+          "failure_context": false,
+          "max_l1_diameter": 0.018925990257255138,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.39285714285714285,
+            0.5357142857142857
+          ],
+          "reference_law": [
+            0.5178773201409567,
+            0.3452515467606378,
+            0.1368711330984056
+          ],
+          "reference_max_l1_radius": 0.011227791608591609
+        },
+        {
+          "cell": [
+            5,
+            8
+          ],
+          "context": 60,
+          "failure_context": false,
+          "max_l1_diameter": 0.0,
+          "physical_state_count": 1,
+          "reference_feature": [
+            0.39285714285714285,
+            0.6071428571428571
+          ],
+          "reference_law": [
+            0.49767056552160044,
+            0.36247034172356174,
+            0.13985909275483788
+          ],
+          "reference_max_l1_radius": 0.010322489815740382
+        },
+        {
+          "cell": [
+            6,
+            0
+          ],
+          "context": 61,
+          "failure_context": false,
+          "max_l1_diameter": 0.0511642306468552,
+          "physical_state_count": 23,
+          "reference_feature": [
+            0.4642857142857143,
+            0.03571428571428571
+          ],
+          "reference_law": [
+            0.6448204351917565,
+            0.23001298508078794,
+            0.1251665797274555
+          ],
+          "reference_max_l1_radius": 0.02826162463245173
+        },
+        {
+          "cell": [
+            6,
+            1
+          ],
+          "context": 62,
+          "failure_context": false,
+          "max_l1_diameter": 0.03456509045430688,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.4642857142857143,
+            0.10714285714285714
+          ],
+          "reference_law": [
+            0.6259109316478505,
+            0.24603652520592978,
+            0.12805254314621975
+          ],
+          "reference_max_l1_radius": 0.020793560512930326
+        },
+        {
+          "cell": [
+            6,
+            2
+          ],
+          "context": 63,
+          "failure_context": false,
+          "max_l1_diameter": 0.034984656714789314,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.4642857142857143,
+            0.17857142857142858
+          ],
+          "reference_law": [
+            0.6065572573205218,
+            0.2624764552379767,
+            0.13096628744150154
+          ],
+          "reference_max_l1_radius": 0.018496980225358256
+        },
+        {
+          "cell": [
+            6,
+            3
+          ],
+          "context": 64,
+          "failure_context": false,
+          "max_l1_diameter": 0.035280185272788867,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.4642857142857143,
+            0.25
+          ],
+          "reference_law": [
+            0.5868444974548718,
+            0.27924917115179815,
+            0.13390633139333008
+          ],
+          "reference_max_l1_radius": 0.01924178536926277
+        },
+        {
+          "cell": [
+            6,
+            4
+          ],
+          "context": 65,
+          "failure_context": false,
+          "max_l1_diameter": 0.03544352358333969,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.4642857142857143,
+            0.32142857142857145
+          ],
+          "reference_law": [
+            0.5668661647637969,
+            0.29626270213779743,
+            0.13687113309840554
+          ],
+          "reference_max_l1_radius": 0.02199505901373716
+        },
+        {
+          "cell": [
+            6,
+            5
+          ],
+          "context": 66,
+          "failure_context": false,
+          "max_l1_diameter": 0.035468704562216624,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.4642857142857143,
+            0.39285714285714285
+          ],
+          "reference_law": [
+            0.5467224910871181,
+            0.31341841615804394,
+            0.13985909275483788
+          ],
+          "reference_max_l1_radius": 0.02470658744901766
+        },
+        {
+          "cell": [
+            6,
+            6
+          ],
+          "context": 67,
+          "failure_context": false,
+          "max_l1_diameter": 0.03781064960399619,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.4642857142857143,
+            0.4642857142857143
+          ],
+          "reference_law": [
+            0.5265183980433074,
+            0.3306130462318083,
+            0.1428685557248843
+          ],
+          "reference_max_l1_radius": 0.02733469297907512
+        },
+        {
+          "cell": [
+            6,
+            7
+          ],
+          "context": 68,
+          "failure_context": false,
+          "max_l1_diameter": 0.011086175759713435,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.4642857142857143,
+            0.5357142857142857
+          ],
+          "reference_law": [
+            0.5063612289731417,
+            0.34774095516116066,
+            0.14589781586569756
+          ],
+          "reference_max_l1_radius": 0.014341825348654913
+        },
+        {
+          "cell": [
+            7,
+            0
+          ],
+          "context": 69,
+          "failure_context": false,
+          "max_l1_diameter": 0.0494432425370773,
+          "physical_state_count": 23,
+          "reference_feature": [
+            0.5357142857142857,
+            0.03571428571428571
+          ],
+          "reference_law": [
+            0.6328856709497883,
+            0.23320799765688158,
+            0.13390633139333008
+          ],
+          "reference_max_l1_radius": 0.02615668050587691
+        },
+        {
+          "cell": [
+            7,
+            1
+          ],
+          "context": 70,
+          "failure_context": false,
+          "max_l1_diameter": 0.03050647855944691,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.5357142857142857,
+            0.10714285714285714
+          ],
+          "reference_law": [
+            0.6139212909622718,
+            0.2492075759393226,
+            0.1368711330984056
+          ],
+          "reference_max_l1_radius": 0.0239647996769137
+        },
+        {
+          "cell": [
+            7,
+            2
+          ],
+          "context": 71,
+          "failure_context": false,
+          "max_l1_diameter": 0.030769630482279015,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.5357142857142857,
+            0.17857142857142858
+          ],
+          "reference_law": [
+            0.5945502950991011,
+            0.26559061214606106,
+            0.13985909275483788
+          ],
+          "reference_max_l1_radius": 0.021586849379577028
+        },
+        {
+          "cell": [
+            7,
+            3
+          ],
+          "context": 72,
+          "failure_context": false,
+          "max_l1_diameter": 0.03092416607860815,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.5357142857142857,
+            0.25
+          ],
+          "reference_law": [
+            0.5748599740747969,
+            0.28227147020031873,
+            0.1428685557248843
+          ],
+          "reference_max_l1_radius": 0.019049788262771428
+        },
+        {
+          "cell": [
+            7,
+            4
+          ],
+          "context": 73,
+          "failure_context": false,
+          "max_l1_diameter": 0.030964319680144042,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.5357142857142857,
+            0.32142857142857145
+          ],
+          "reference_law": [
+            0.5549453786472923,
+            0.2991568054870101,
+            0.14589781586569756
+          ],
+          "reference_max_l1_radius": 0.016385518026824142
+        },
+        {
+          "cell": [
+            7,
+            5
+          ],
+          "context": 74,
+          "failure_context": false,
+          "max_l1_diameter": 0.030886281457503245,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.5357142857142857,
+            0.39285714285714285
+          ],
+          "reference_law": [
+            0.534907512998197,
+            0.3161473678858836,
+            0.14894511911591934
+          ],
+          "reference_max_l1_radius": 0.017256282017177965
+        },
+        {
+          "cell": [
+            7,
+            6
+          ],
+          "context": 75,
+          "failure_context": false,
+          "max_l1_diameter": 0.04928103272230394,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.5357142857142857,
+            0.4642857142857143
+          ],
+          "reference_law": [
+            0.5148512368131176,
+            0.3331400958630503,
+            0.15200866732383203
+          ],
+          "reference_max_l1_radius": 0.029414768333377028
+        },
+        {
+          "cell": [
+            7,
+            7
+          ],
+          "context": 76,
+          "failure_context": false,
+          "max_l1_diameter": 0.0303712644247347,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.5357142857142857,
+            0.5357142857142857
+          ],
+          "reference_law": [
+            0.4948829647765867,
+            0.3500304129226765,
+            0.15508662230073672
+          ],
+          "reference_max_l1_radius": 0.02236882548019664
+        },
+        {
+          "cell": [
+            8,
+            0
+          ],
+          "context": 77,
+          "failure_context": false,
+          "max_l1_diameter": 0.029570849971756186,
+          "physical_state_count": 9,
+          "reference_feature": [
+            0.6071428571428571,
+            0.03571428571428571
+          ],
+          "reference_law": [
+            0.6208367865407375,
+            0.23629465773437822,
+            0.1428685557248843
+          ],
+          "reference_max_l1_radius": 0.0181396040438489
+        },
+        {
+          "cell": [
+            8,
+            1
+          ],
+          "context": 78,
+          "failure_context": false,
+          "max_l1_diameter": 0.017906681986098683,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.6071428571428571,
+            0.10714285714285714
+          ],
+          "reference_law": [
+            0.601844736668597,
+            0.25225744746570544,
+            0.14589781586569756
+          ],
+          "reference_max_l1_radius": 0.009091134283709418
+        },
+        {
+          "cell": [
+            8,
+            2
+          ],
+          "context": 79,
+          "failure_context": false,
+          "max_l1_diameter": 0.018192742474117563,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.6071428571428571,
+            0.17857142857142858
+          ],
+          "reference_law": [
+            0.5824840792031815,
+            0.2685708016808992,
+            0.14894511911591932
+          ],
+          "reference_max_l1_radius": 0.011571422694155675
+        },
+        {
+          "cell": [
+            8,
+            3
+          ],
+          "context": 80,
+          "failure_context": false,
+          "max_l1_diameter": 0.018403622273123366,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.6071428571428571,
+            0.25
+          ],
+          "reference_law": [
+            0.5628439805653165,
+            0.2851473521108515,
+            0.152008667323832
+          ],
+          "reference_max_l1_radius": 0.01435096470299932
+        },
+        {
+          "cell": [
+            8,
+            4
+          ],
+          "context": 81,
+          "failure_context": false,
+          "max_l1_diameter": 0.03710329084310593,
+          "physical_state_count": 3,
+          "reference_feature": [
+            0.6071428571428571,
+            0.32142857142857145
+          ],
+          "reference_law": [
+            0.5430206723884303,
+            0.30189270531083295,
+            0.15508662230073672
+          ],
+          "reference_max_l1_radius": 0.019988639221036858
+        },
+        {
+          "cell": [
+            8,
+            5
+          ],
+          "context": 82,
+          "failure_context": false,
+          "max_l1_diameter": 0.018573743498718126,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.6071428571428571,
+            0.39285714285714285
+          ],
+          "reference_law": [
+            0.523115558909454,
+            0.31870733100925974,
+            0.15817711008128624
+          ],
+          "reference_max_l1_radius": 0.017334097543698385
+        },
+        {
+          "cell": [
+            8,
+            6
+          ],
+          "context": 83,
+          "failure_context": false,
+          "max_l1_diameter": 0.018493124750964818,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.6071428571428571,
+            0.4642857142857143
+          ],
+          "reference_law": [
+            0.5032330647775854,
+            0.3354887098517237,
+            0.16127822537069084
+          ],
+          "reference_max_l1_radius": 0.014606361811628499
+        },
+        {
+          "cell": [
+            8,
+            7
+          ],
+          "context": 84,
+          "failure_context": false,
+          "max_l1_diameter": 0.01832760557107785,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.6071428571428571,
+            0.5357142857142857
+          ],
+          "reference_law": [
+            0.48347831744712183,
+            0.35213364639582,
+            0.1643880361570581
+          ],
+          "reference_max_l1_radius": 0.011845343108026374
+        },
+        {
+          "cell": [
+            8,
+            8
+          ],
+          "context": 85,
+          "failure_context": false,
+          "max_l1_diameter": 0.0,
+          "physical_state_count": 1,
+          "reference_feature": [
+            0.6071428571428571,
+            0.6071428571428571
+          ],
+          "reference_law": [
+            0.4639547725355286,
+            0.36854063899882483,
+            0.16750458846564653
+          ],
+          "reference_max_l1_radius": 0.008988072671633845
+        },
+        {
+          "cell": [
+            9,
+            0
+          ],
+          "context": 86,
+          "failure_context": false,
+          "max_l1_diameter": 0.04950523090230183,
+          "physical_state_count": 11,
+          "reference_feature": [
+            0.6785714285714286,
+            0.03571428571428571
+          ],
+          "reference_law": [
+            0.6087144826131979,
+            0.23927685006297,
+            0.152008667323832
+          ],
+          "reference_max_l1_radius": 0.027656883801335047
+        },
+        {
+          "cell": [
+            9,
+            1
+          ],
+          "context": 87,
+          "failure_context": false,
+          "max_l1_diameter": 0.03093506720169853,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.6785714285714286,
+            0.10714285714285714
+          ],
+          "reference_law": [
+            0.5897220483447992,
+            0.255191329354464,
+            0.15508662230073672
+          ],
+          "reference_max_l1_radius": 0.019563634452203688
+        },
+        {
+          "cell": [
+            9,
+            2
+          ],
+          "context": 88,
+          "failure_context": false,
+          "max_l1_diameter": 0.031092259108712827,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.6785714285714286,
+            0.17857142857142858
+          ],
+          "reference_law": [
+            0.5703991943216832,
+            0.27142369559703056,
+            0.15817711008128624
+          ],
+          "reference_max_l1_radius": 0.01712263707593148
+        },
+        {
+          "cell": [
+            9,
+            3
+          ],
+          "context": 89,
+          "failure_context": false,
+          "max_l1_diameter": 0.031138028654574212,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.6785714285714286,
+            0.25
+          ],
+          "reference_law": [
+            0.5508366292911943,
+            0.2878851453381149,
+            0.16127822537069084
+          ],
+          "reference_max_l1_radius": 0.016582908525259815
+        },
+        {
+          "cell": [
+            9,
+            4
+          ],
+          "context": 90,
+          "failure_context": false,
+          "max_l1_diameter": 0.031068069953385014,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.6785714285714286,
+            0.32142857142857145
+          ],
+          "reference_law": [
+            0.5311314118492433,
+            0.3044805519936984,
+            0.16438803615705816
+          ],
+          "reference_max_l1_radius": 0.019173070491784072
+        },
+        {
+          "cell": [
+            9,
+            5
+          ],
+          "context": 91,
+          "failure_context": false,
+          "max_l1_diameter": 0.030880145007373266,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.6785714285714286,
+            0.39285714285714285
+          ],
+          "reference_law": [
+            0.511384984633444,
+            0.32111042690090946,
+            0.16750458846564653
+          ],
+          "reference_max_l1_radius": 0.021700833125485736
+        },
+        {
+          "cell": [
+            9,
+            6
+          ],
+          "context": 92,
+          "failure_context": false,
+          "max_l1_diameter": 0.04878653969508143,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.6785714285714286,
+            0.4642857142857143
+          ],
+          "reference_law": [
+            0.49170098223487696,
+            0.33767310653459665,
+            0.17062591123052637
+          ],
+          "reference_max_l1_radius": 0.02465931080580494
+        },
+        {
+          "cell": [
+            9,
+            7
+          ],
+          "context": 93,
+          "failure_context": false,
+          "max_l1_diameter": 0.04814868800636002,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.6785714285714286,
+            0.5357142857142857
+          ],
+          "reference_law": [
+            0.47218291143024554,
+            0.35406706731168486,
+            0.17375002125806954
+          ],
+          "reference_max_l1_radius": 0.02641498956402477
+        },
+        {
+          "cell": [
+            9,
+            8
+          ],
+          "context": 94,
+          "failure_context": false,
+          "max_l1_diameter": 0.029313214567207674,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.6785714285714286,
+            0.6071428571428571
+          ],
+          "reference_law": [
+            0.45293181364455426,
+            0.3701932580996003,
+            0.17687492825584536
+          ],
+          "reference_max_l1_radius": 0.018790457931677718
+        },
+        {
+          "cell": [
+            9,
+            9
+          ],
+          "context": 95,
+          "failure_context": false,
+          "max_l1_diameter": 0.028626018569516687,
+          "physical_state_count": 3,
+          "reference_feature": [
+            0.6785714285714286,
+            0.6785714285714286
+          ],
+          "reference_law": [
+            0.43404402205122894,
+            0.38595733804887605,
+            0.1799986398998949
+          ],
+          "reference_max_l1_radius": 0.015870848502063384
+        },
+        {
+          "cell": [
+            9,
+            10
+          ],
+          "context": 96,
+          "failure_context": false,
+          "max_l1_diameter": 0.01689292041202009,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.6785714285714286,
+            0.75
+          ],
+          "reference_law": [
+            0.4156091190121663,
+            0.4012717140748324,
+            0.18311916691300126
+          ],
+          "reference_max_l1_radius": 0.013014083954130562
+        },
+        {
+          "cell": [
+            10,
+            1
+          ],
+          "context": 97,
+          "failure_context": false,
+          "max_l1_diameter": 0.03570476560268035,
+          "physical_state_count": 3,
+          "reference_feature": [
+            0.75,
+            0.10714285714285714
+          ],
+          "reference_law": [
+            0.5775952934064511,
+            0.2580166704364908,
+            0.16438803615705816
+          ],
+          "reference_max_l1_radius": 0.022067730492780657
+        },
+        {
+          "cell": [
+            10,
+            2
+          ],
+          "context": 98,
+          "failure_context": false,
+          "max_l1_diameter": 0.01934616447645976,
+          "physical_state_count": 3,
+          "reference_feature": [
+            0.75,
+            0.17857142857142858
+          ],
+          "reference_law": [
+            0.5583371067395103,
+            0.2741583047948432,
+            0.16750458846564653
+          ],
+          "reference_max_l1_radius": 0.012496896819185893
+        },
+        {
+          "cell": [
+            10,
+            3
+          ],
+          "context": 99,
+          "failure_context": false,
+          "max_l1_diameter": 0.037423910677003375,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.75,
+            0.25
+          ],
+          "reference_law": [
+            0.5388785162737108,
+            0.2904955724957629,
+            0.17062591123052637
+          ],
+          "reference_max_l1_radius": 0.027978410091465733
+        },
+        {
+          "cell": [
+            10,
+            4
+          ],
+          "context": 100,
+          "failure_context": false,
+          "max_l1_diameter": 0.03727636149383251,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.75,
+            0.32142857142857145
+          ],
+          "reference_law": [
+            0.5193170630600709,
+            0.3069329156818596,
+            0.17375002125806954
+          ],
+          "reference_max_l1_radius": 0.0252444112554899
+        },
+        {
+          "cell": [
+            10,
+            5
+          ],
+          "context": 101,
+          "failure_context": false,
+          "max_l1_diameter": 0.036983273915323606,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.75,
+            0.39285714285714285
+          ],
+          "reference_law": [
+            0.49975388298125506,
+            0.32337118876289955,
+            0.17687492825584536
+          ],
+          "reference_max_l1_radius": 0.022413145650279465
+        },
+        {
+          "cell": [
+            10,
+            6
+          ],
+          "context": 102,
+          "failure_context": false,
+          "max_l1_diameter": 0.03654598991036967,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.75,
+            0.4642857142857143
+          ],
+          "reference_law": [
+            0.48029148894789403,
+            0.339709871152211,
+            0.1799986398998949
+          ],
+          "reference_max_l1_radius": 0.019524175214985756
+        },
+        {
+          "cell": [
+            10,
+            7
+          ],
+          "context": 103,
+          "failure_context": false,
+          "max_l1_diameter": 0.03596863457250715,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.75,
+            0.5357142857142857
+          ],
+          "reference_law": [
+            0.46103146325476435,
+            0.3558493698322344,
+            0.18311916691300126
+          ],
+          "reference_max_l1_radius": 0.019350415776712676
+        },
+        {
+          "cell": [
+            10,
+            8
+          ],
+          "context": 104,
+          "failure_context": false,
+          "max_l1_diameter": 0.035258000394084665,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.75,
+            0.6071428571428571
+          ],
+          "reference_law": [
+            0.44207217041156127,
+            0.37169330146196744,
+            0.18623452812647137
+          ],
+          "reference_max_l1_radius": 0.021522258581331777
+        },
+        {
+          "cell": [
+            10,
+            9
+          ],
+          "context": 105,
+          "failure_context": false,
+          "max_l1_diameter": 0.023318569890449115,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.75,
+            0.6785714285714286
+          ],
+          "reference_law": [
+            0.42350660013493363,
+            0.3871506443669697,
+            0.18934275549809662
+          ],
+          "reference_max_l1_radius": 0.011981413709546057
+        },
+        {
+          "cell": [
+            10,
+            10
+          ],
+          "context": 106,
+          "failure_context": false,
+          "max_l1_diameter": 0.03297362785276767,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.75,
+            0.75
+          ],
+          "reference_law": [
+            0.4054204406061159,
+            0.40213766033451687,
+            0.19244189905936723
+          ],
+          "reference_max_l1_radius": 0.024557615071207878
+        },
+        {
+          "cell": [
+            10,
+            11
+          ],
+          "context": 107,
+          "failure_context": false,
+          "max_l1_diameter": 0.031872564655153895,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.75,
+            0.8214285714285714
+          ],
+          "reference_law": [
+            0.38789046466254085,
+            0.4165795035717922,
+            0.195530031765667
+          ],
+          "reference_max_l1_radius": 0.02143415723102718
+        },
+        {
+          "cell": [
+            10,
+            12
+          ],
+          "context": 108,
+          "failure_context": false,
+          "max_l1_diameter": 0.030703332736850386,
+          "physical_state_count": 3,
+          "reference_feature": [
+            0.75,
+            0.8928571428571429
+          ],
+          "reference_law": [
+            0.3709832883270434,
+            0.4304114574488904,
+            0.1986052542240662
+          ],
+          "reference_max_l1_radius": 0.018421377058109478
+        },
+        {
+          "cell": [
+            10,
+            13
+          ],
+          "context": 109,
+          "failure_context": false,
+          "max_l1_diameter": 0.014636607166896881,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.75,
+            0.9642857142857143
+          ],
+          "reference_law": [
+            0.35475453460242373,
+            0.4435797661231285,
+            0.2016656992744478
+          ],
+          "reference_max_l1_radius": 0.015549749582128347
+        },
+        {
+          "cell": [
+            11,
+            3
+          ],
+          "context": 110,
+          "failure_context": false,
+          "max_l1_diameter": 0.0,
+          "physical_state_count": 1,
+          "reference_feature": [
+            0.8214285714285714,
+            0.25
+          ],
+          "reference_law": [
+            0.5270098706846108,
+            0.29299148941549424,
+            0.1799986398998949
+          ],
+          "reference_max_l1_radius": 0.02000242459770213
+        },
+        {
+          "cell": [
+            11,
+            4
+          ],
+          "context": 111,
+          "failure_context": false,
+          "max_l1_diameter": 0.01807852147216099,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.8214285714285714,
+            0.32142857142857145
+          ],
+          "reference_law": [
+            0.5076163628717533,
+            0.30926447021524556,
+            0.18311916691300129
+          ],
+          "reference_max_l1_radius": 0.01738685299192827
+        },
+        {
+          "cell": [
+            11,
+            5
+          ],
+          "context": 112,
+          "failure_context": false,
+          "max_l1_diameter": 0.017987995423064645,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.8214285714285714,
+            0.39285714285714285
+          ],
+          "reference_law": [
+            0.48825928312411715,
+            0.3255061887494115,
+            0.18623452812647137
+          ],
+          "reference_max_l1_radius": 0.014704221946317292
+        },
+        {
+          "cell": [
+            11,
+            6
+          ],
+          "context": 113,
+          "failure_context": false,
+          "max_l1_diameter": 0.01781593285886937,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.8214285714285714,
+            0.4642857142857143
+          ],
+          "reference_law": [
+            0.4690397188613814,
+            0.3416175256405219,
+            0.18934275549809662
+          ],
+          "reference_max_l1_radius": 0.011993074799875575
+        },
+        {
+          "cell": [
+            11,
+            7
+          ],
+          "context": 114,
+          "failure_context": false,
+          "max_l1_diameter": 0.017564647637063113,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.8214285714285714,
+            0.5357142857142857
+          ],
+          "reference_law": [
+            0.4500570571801568,
+            0.35750104376047587,
+            0.19244189905936723
+          ],
+          "reference_max_l1_radius": 0.009292386709049638
+        },
+        {
+          "cell": [
+            11,
+            8
+          ],
+          "context": 115,
+          "failure_context": false,
+          "max_l1_diameter": 0.017237975291324537,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.8214285714285714,
+            0.6071428571428571
+          ],
+          "reference_law": [
+            0.431406760057796,
+            0.37306320817653704,
+            0.195530031765667
+          ],
+          "reference_max_l1_radius": 0.010597768326466722
+        },
+        {
+          "cell": [
+            11,
+            9
+          ],
+          "context": 116,
+          "failure_context": false,
+          "max_l1_diameter": 0.016841130280160377,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.8214285714285714,
+            0.6785714285714286
+          ],
+          "reference_law": [
+            0.4131783028517657,
+            0.38821644292416807,
+            0.19860525422406625
+          ],
+          "reference_max_l1_radius": 0.012768757812498671
+        },
+        {
+          "cell": [
+            11,
+            10
+          ],
+          "context": 117,
+          "failure_context": false,
+          "max_l1_diameter": 0.03250906185873237,
+          "physical_state_count": 3,
+          "reference_feature": [
+            0.8214285714285714,
+            0.75
+          ],
+          "reference_law": [
+            0.3954533698464836,
+            0.4028809308790686,
+            0.2016656992744478
+          ],
+          "reference_max_l1_radius": 0.017749920724645568
+        },
+        {
+          "cell": [
+            11,
+            11
+          ],
+          "context": 118,
+          "failure_context": false,
+          "max_l1_diameter": 0.015586270229293736,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.8214285714285714,
+            0.8214285714285714
+          ],
+          "reference_law": [
+            0.37830438119829346,
+            0.4169860824006797,
+            0.20470953640102688
+          ],
+          "reference_max_l1_radius": 0.014901676746589626
+        },
+        {
+          "cell": [
+            11,
+            12
+          ],
+          "context": 119,
+          "failure_context": false,
+          "max_l1_diameter": 0.014999787740336418,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.8214285714285714,
+            0.8928571428571429
+          ],
+          "reference_law": [
+            0.3617934012995491,
+            0.43047162274760736,
+            0.20773497595284351
+          ],
+          "reference_max_l1_radius": 0.01217752724210075
+        },
+        {
+          "cell": [
+            11,
+            13
+          ],
+          "context": 120,
+          "failure_context": false,
+          "max_l1_diameter": 0.021154067393344328,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.8214285714285714,
+            0.9642857142857143
+          ],
+          "reference_law": [
+            0.3459714520148396,
+            0.44328827483166355,
+            0.2107402731534969
+          ],
+          "reference_max_l1_radius": 0.01638033905408201
+        },
+        {
+          "cell": [
+            12,
+            5
+          ],
+          "context": 121,
+          "failure_context": false,
+          "max_l1_diameter": 0.01787181307956065,
+          "physical_state_count": 2,
+          "reference_feature": [
+            0.8928571428571429,
+            0.39285714285714285
+          ],
+          "reference_law": [
+            0.4769363775834432,
+            0.3275335906508898,
+            0.195530031765667
+          ],
+          "reference_max_l1_radius": 0.017986066982131177
+        },
+        {
+          "cell": [
+            12,
+            6
+          ],
+          "context": 122,
+          "failure_context": false,
+          "max_l1_diameter": 0.03208417026514532,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.8928571428571429,
+            0.4642857142857143
+          ],
+          "reference_law": [
+            0.4579787158863846,
+            0.3434160298895491,
+            0.19860525422406625
+          ],
+          "reference_max_l1_radius": 0.020236231243796088
+        },
+        {
+          "cell": [
+            12,
+            7
+          ],
+          "context": 123,
+          "failure_context": false,
+          "max_l1_diameter": 0.031464753347522995,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.8928571428571429,
+            0.5357142857142857
+          ],
+          "reference_law": [
+            0.439290473750351,
+            0.35904382697520115,
+            0.2016656992744478
+          ],
+          "reference_max_l1_radius": 0.022340948790037424
+        },
+        {
+          "cell": [
+            12,
+            8
+          ],
+          "context": 124,
+          "failure_context": false,
+          "max_l1_diameter": 0.0474442135133214,
+          "physical_state_count": 6,
+          "reference_feature": [
+            0.8928571428571429,
+            0.6071428571428571
+          ],
+          "reference_law": [
+            0.420964023129601,
+            0.37432644046937213,
+            0.20470953640102688
+          ],
+          "reference_max_l1_radius": 0.02427048942195162
+        },
+        {
+          "cell": [
+            12,
+            9
+          ],
+          "context": 125,
+          "failure_context": false,
+          "max_l1_diameter": 0.029460774287080355,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.8928571428571429,
+            0.6785714285714286
+          ],
+          "reference_law": [
+            0.40308519349642236,
+            0.3891798305507342,
+            0.20773497595284351
+          ],
+          "reference_max_l1_radius": 0.020171814583215097
+        },
+        {
+          "cell": [
+            12,
+            10
+          ],
+          "context": 126,
+          "failure_context": false,
+          "max_l1_diameter": 0.028504395207525957,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.8928571428571429,
+            0.75
+          ],
+          "reference_law": [
+            0.38573159446505206,
+            0.4035281323814511,
+            0.2107402731534969
+          ],
+          "reference_max_l1_radius": 0.01724435053342735
+        },
+        {
+          "cell": [
+            12,
+            11
+          ],
+          "context": 127,
+          "failure_context": false,
+          "max_l1_diameter": 0.02747781156155968,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.8928571428571429,
+            0.8214285714285714
+          ],
+          "reference_law": [
+            0.36897128474044427,
+            0.417304983377328,
+            0.2137237318822277
+          ],
+          "reference_max_l1_radius": 0.01442520631560168
+        },
+        {
+          "cell": [
+            12,
+            12
+          ],
+          "context": 128,
+          "failure_context": false,
+          "max_l1_diameter": 0.026394207149652904,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.8928571428571429,
+            0.8928571428571429
+          ],
+          "reference_law": [
+            0.35286182807954525,
+            0.43045446371003604,
+            0.2166837082104187
+          ],
+          "reference_max_l1_radius": 0.014650618500661988
+        },
+        {
+          "cell": [
+            12,
+            13
+          ],
+          "context": 129,
+          "failure_context": false,
+          "max_l1_diameter": 0.03551065362505093,
+          "physical_state_count": 18,
+          "reference_feature": [
+            0.8928571428571429,
+            0.9642857142857143
+          ],
+          "reference_law": [
+            0.3374497506137115,
+            0.4429316357066435,
+            0.21961861367964491
+          ],
+          "reference_max_l1_radius": 0.01946715460240797
+        },
+        {
+          "cell": [
+            13,
+            6
+          ],
+          "context": 130,
+          "failure_context": false,
+          "max_l1_diameter": 0.0,
+          "physical_state_count": 1,
+          "reference_feature": [
+            0.9642857142857143,
+            0.4642857142857143
+          ],
+          "reference_law": [
+            0.44713878515390637,
+            0.3451262388932501,
+            0.20773497595284351
+          ],
+          "reference_max_l1_radius": 0.008705609527207364
+        },
+        {
+          "cell": [
+            13,
+            7
+          ],
+          "context": 131,
+          "failure_context": false,
+          "max_l1_diameter": 0.036965346635605606,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.9642857142857143,
+            0.5357142857142857
+          ],
+          "reference_law": [
+            0.4287596027663549,
+            0.3605001240801482,
+            0.2107402731534969
+          ],
+          "reference_max_l1_radius": 0.025889351828665697
+        },
+        {
+          "cell": [
+            13,
+            8
+          ],
+          "context": 132,
+          "failure_context": false,
+          "max_l1_diameter": 0.0360186046748609,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.9642857142857143,
+            0.6071428571428571
+          ],
+          "reference_law": [
+            0.41076939894855824,
+            0.37550686916921405,
+            0.2137237318822277
+          ],
+          "reference_max_l1_radius": 0.02282763886762945
+        },
+        {
+          "cell": [
+            13,
+            9
+          ],
+          "context": 133,
+          "failure_context": false,
+          "max_l1_diameter": 0.03495839977244611,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.9642857142857143,
+            0.6785714285714286
+          ],
+          "reference_law": [
+            0.3932502637040936,
+            0.3900660280854877,
+            0.2166837082104187
+          ],
+          "reference_max_l1_radius": 0.019820735972523207
+        },
+        {
+          "cell": [
+            13,
+            10
+          ],
+          "context": 134,
+          "failure_context": false,
+          "max_l1_diameter": 0.033798984693241996,
+          "physical_state_count": 5,
+          "reference_feature": [
+            0.9642857142857143,
+            0.75
+          ],
+          "reference_law": [
+            0.37627569767231694,
+            0.4041056886480382,
+            0.2196186136796449
+          ],
+          "reference_max_l1_radius": 0.016904624747267588
+        },
+        {
+          "cell": [
+            13,
+            11
+          ],
+          "context": 135,
+          "failure_context": false,
+          "max_l1_diameter": 0.018677536220467306,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.9642857142857143,
+            0.8214285714285714
+          ],
+          "reference_law": [
+            0.3599094228550513,
+            0.41756365883540864,
+            0.2225269183095401
+          ],
+          "reference_max_l1_radius": 0.014111119063239252
+        },
+        {
+          "cell": [
+            13,
+            12
+          ],
+          "context": 136,
+          "failure_context": false,
+          "max_l1_diameter": 0.018147218943738247,
+          "physical_state_count": 4,
+          "reference_feature": [
+            0.9642857142857143,
+            0.8928571428571429
+          ],
+          "reference_law": [
+            0.3442045826898424,
+            0.4303882639842264,
+            0.22540715332593114
+          ],
+          "reference_max_l1_radius": 0.011467149459512327
+        },
+        {
+          "cell": [
+            13,
+            13
+          ],
+          "context": 137,
+          "failure_context": false,
+          "max_l1_diameter": 0.02918754619424002,
+          "physical_state_count": 23,
+          "reference_feature": [
+            0.9642857142857143,
+            0.9642857142857143
+          ],
+          "reference_law": [
+            0.32920333717360684,
+            0.44253874922450065,
+            0.22825791360189257
+          ],
+          "reference_max_l1_radius": 0.022280575004580666
+        },
+        {
+          "cell": null,
+          "context": 138,
+          "failure_context": true,
+          "max_l1_diameter": 0.0,
+          "physical_state_count": 1,
+          "reference_feature": null,
+          "reference_law": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "reference_max_l1_radius": 0.0
+        }
+      ],
+      "contexts_per_stage": 139,
+      "epsilon_original": 0.08214285714285714,
+      "epsilon_tighter": 0.04107142857142857,
+      "max_reference_l1_radius": 0.031887509093724425,
+      "max_within_context_l1_diameter": 0.0511642306468552,
+      "pairwise_bound_verified": true,
+      "resolution": 14,
+      "tighter_reference_bound_verified": true
+    }
+  ]
+}

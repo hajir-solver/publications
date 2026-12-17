@@ -1,0 +1,74 @@
+schema_version: 1
+description: 'Integration only: short budgets and dedicated smoke seeds; not scientific
+  evidence.'
+common:
+  episodes: 12
+  horizon: 20
+  c_max: 20
+  confidence_p: 0.05
+  diagnostics_every: 6
+groups:
+- study: exact
+  tier: E
+  arms:
+  - nonlinear_context_replay
+  - physical_table_replay
+  - statewise_replay
+  - context_no_replay
+  - state_action_no_replay
+  scales:
+  - 0.1
+  - 1.0
+  seeds:
+    calibration:
+    - 901
+    - 902
+    evaluation:
+    - 911
+    - 912
+- study: exact
+  tier: E
+  arms:
+  - ucbvi_ch
+  scales:
+  - 0.001
+  - 0.1
+  seeds:
+    calibration:
+    - 901
+    - 902
+    evaluation:
+    - 911
+    - 912
+- study: approximate
+  tier: L
+  arms:
+  - nonlinear_context_replay
+  resolutions:
+  - 2
+  - 8
+  - 14
+  scales:
+  - 0.1
+  tolerance_modes:
+  - original
+  - cell_center
+  seeds:
+    evaluation:
+    - 911
+    - 912
+- study: approximate
+  tier: L
+  arms:
+  - physical_table_replay
+  - statewise_replay
+  resolutions:
+  - 2
+  - 8
+  - 14
+  scales:
+  - 0.1
+  seeds:
+    evaluation:
+    - 911
+    - 912

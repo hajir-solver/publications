@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "correctness_tests_passed": 172,
+  "source_sha256": "aa35b261e4fc3225278f6d21a760a7dae2d84b93959de78cb2295db2bf7e43d0",
+  "staged_compact_reanalysis_matches_original_tables": {
+    "group_metrics.csv": 2790,
+    "paired_differences.csv": 3735,
+    "seed_metrics.csv": 2595,
+    "selected_evaluation_metrics.csv": 270,
+    "selected_evaluation_seed_metrics.csv": 360,
+    "selected_scales.csv": 6
+  },
+  "optional_paired_seed_reconstruction_verified": {
+    "rows": 74700,
+    "numeric_format_differences": 0,
+    "maximum_numeric_difference": 0.0
+  },
+  "scientific_source_and_retained_csvs_unchanged": true,
+  "raw_learning_files_included": false,
+  "raw_episodes_revalidated_during_packaging": false,
+  "new_experiments_run_for_packaging": false,
+  "scope": "Summary reanalysis, source preservation, package dependency tests, and archive/file integrity; original scientific results retained."
+}

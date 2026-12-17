@@ -1,0 +1,58 @@
+statistical_bonus_scale: 0.1
+workers: 4
+episodes: 10000
+confidence_p: 0.05
+output_mode: compact
+
+evaluations:
+  - name: calibrated_exact_v1
+    tier: E
+    mission_stake_C: 20
+    context_resolution_m:
+      - 4
+    seeds:
+      - 201
+      - 202
+      - 203
+      - 204
+      - 205
+      - 206
+      - 207
+      - 208
+      - 209
+      - 210
+      - 211
+      - 212
+      - 213
+      - 214
+      - 215
+      - 216
+      - 217
+      - 218
+      - 219
+      - 220
+    arms:
+      - nonlinear_context_replay
+      - physical_table_replay
+      - statewise_replay
+      - context_no_replay
+    output_directory: results/raw/calibrated_exact_v1
+
+  - name: calibrated_tier_l_gate_v1
+    tier: L
+    mission_stake_C: 20
+    context_resolution_m:
+      - 2
+      - 8
+      - 14
+    seeds:
+      - 201
+      - 202
+      - 203
+      - 204
+      - 205
+    arms:
+      - nonlinear_context_replay
+      - physical_table_replay
+      - statewise_replay
+    output_directory: results/raw/calibrated_tier_l_gate_v1

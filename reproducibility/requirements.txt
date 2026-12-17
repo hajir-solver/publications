@@ -1,0 +1,8 @@
+# Python 3.12. Rebuild the article from retained results.
+# For fresh training in a separate environment, see docs/full-rerun.md.
+matplotlib==3.10.8
+numpy==2.3.5
+pandas==2.2.3
+PyYAML==6.0.3
+# Use the same PDF font subsetter as the article figures.
+fonttools==4.61.1

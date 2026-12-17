@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-10-31T21:41:05.242098+00:00",
+  "archive_sha256": "acc9f5fb92e226e325529c8b9b42ee993fe144731732ca1f17e6ac5b4bfe20f5",
+  "source_sha256": "aa35b261e4fc3225278f6d21a760a7dae2d84b93959de78cb2295db2bf7e43d0",
+  "python": "3.12.1 | packaged by Anaconda, Inc. | (main, Jan 19 2024, 09:45:58) [Clang 14.0.6 ]",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "dependencies": {
+    "numpy": "2.5.1",
+    "pandas": "3.0.5",
+    "matplotlib": "3.11.1",
+    "pyyaml": "6.0.3",
+    "pytest": "9.2.0",
+    "ruff": "0.17.3"
+  },
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "scientific_results_imported": false,
+  "correctness_tests_passed": 172,
+  "design_gates_passed": true,
+  "hardware_sysctl": {
+    "machdep.cpu.brand_string": "Apple M5",
+    "hw.physicalcpu": "10",
+    "hw.logicalcpu": "10",
+    "hw.memsize": "17179869184"
+  },
+  "sharing_edition_note": "Original hardware/software provenance; machine-specific absolute paths omitted."
+}
